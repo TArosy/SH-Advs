@@ -1,0 +1,21 @@
+#import "../Template.typ": *
+// Paragraphs: 000-000
+#let gp20 = {
+  story-group(
+    story-paragraph(
+      story-sentence(""),
+      story-sentence(""),
+      story-sentence(""),
+    ),
+    story-paragraph(
+      story-sentence(""),
+      story-sentence(""),
+      story-sentence(""),
+    ),
+    story-paragraph(
+      story-sentence(""),
+      story-sentence(""),
+      story-sentence(""),
+    ),
+  )
+}

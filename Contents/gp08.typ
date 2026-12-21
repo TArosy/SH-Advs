@@ -1,0 +1,156 @@
+#import "../Template.typ": *
+// Paragraphs: 028-029
+#let gp08 = {
+  story-group(
+    story-paragraph(
+      story-sentence(
+        "He picked it up and gazed at it in the peculiar introspective fashion which was characteristic of him.",
+        note(
+          "IC",
+          "pick up",
+          match: "picked up",
+          en: "When you pick something up, you lift it up.",
+          zh: "拿起；提起；拾起；捡起",
+        ),
+        note(
+          "W",
+          "gaze",
+          match: "gazed",
+          pos: "v",
+          ipa: "/ɡeɪz/",
+          en: "If you gaze at someone or something, you look steadily at them for a long time, for example because you find them attractive or interesting, or because you are thinking about something else.",
+        ),
+        note(
+          "W",
+          "peculiar",
+          pos: "adj",
+          ipa: "/pɪ'kjuːliər/",
+          en: "If you describe someone or something as peculiar, you think that they are strange or unusual, sometimes in an unpleasant way.",
+        ),
+        note(
+          "W",
+          "introspective",
+          pos: "adj",
+          ipa: "/ˌɪntrə'spektɪv/",
+          en: "Introspective people spend a lot of time examining their own thoughts, ideas, and feelings.",
+        ),
+      ),
+      story-sentence(
+        "“It is perhaps less suggestive than it might have been,” he remarked, “and yet there are a few inferences which are very distinct, and a few others which represent at least a strong balance of probability.",
+        note(
+          "IW",
+          "suggestive",
+          pos: "adj",
+          ipa: "/sə'dʒestɪv/",
+          en: "Something that is suggestive of something else is quite like it or may be a sign of it.",
+          zh: "使人想起…的;引起联想的;暗示的; | 有启发性的、能提供线索的(侦探语境)",
+        ),
+        note(
+          "IW",
+          "distinct",
+          pos: "adj",
+          ipa: "/dɪ'stɪŋkt/",
+          en: "If something is distinct, you can hear, see, or taste it clearly. | If an idea, thought, or intention is distinct, it is clear and definite.",
+        ),
+        note(
+          "I",
+          "a strong balance of probability",
+          zh: "（福尔摩斯原著常用表达）大概率成立、可能性占上风",
+        ),
+      ),
+      story-sentence(
+        "That the man was highly intellectual is of course obvious upon the face of it, and also that he was fairly well-to-do within the last three years, although he has now fallen upon evil days.",
+        note(
+          "W",
+          "intellectual",
+          pos: "adj",
+          ipa: "/ˌɪntə'lektʃuəl/",
+          en: "Intellectual means involving a person's ability to think and to understand ideas and information.",
+        ),
+        note(
+          "IW",
+          "fair",
+          match: "fairly",
+          pos: "adj",
+          ipa: "",
+          en: "If you describe someone or something as fair, you mean that they are average in standard or quality, neither very good nor very bad. | A fair amount, degree, size, or distance is quite a large amount, degree, size, or distance.",
+        ),
+        note(
+          "IP",
+          "the evil day",
+          match: "evil days",
+          zh: "倒霉的日子/时刻",
+        ),
+      ),
+      story-sentence(
+        "He had foresight, but has less now than formerly, pointing to a moral retrogression, which, when taken with the decline of his fortunes, seems to indicate some evil influence, probably drink, at work upon him.",
+        note(
+          "W",
+          "foresight",
+          pos: "n",
+          ipa: "/'fɔːrsaɪt/",
+          en: "Someone's foresight is their ability to see what is likely to happen in the future and to take appropriate action.",
+        ),
+        note(
+          "W",
+          "formerly",
+          match: "formerly",
+          pos: "adj",
+          ipa: "/'fɔːrmər/",
+          en: "Former is used to describe a situation or period of time which came before the present one.",
+        ),
+        note(
+          "IW",
+          "moral",
+          pos: "n/adj",
+          cpos: "n",
+          ipa: "/'mɔːrəl/",
+          en: "Morals are principles and beliefs concerning right and wrong behaviour.",
+          zh: "道德（规范）;品德;品行",
+        ),
+        note(
+          "W",
+          "retrogression",
+          pos: "n",
+          ipa: "/ˌrɛtrə'grɛʃən/",
+          en: "Retrogression means moving back to an earlier and less efficient stage of development.",
+          zh: "倒退;衰退;退化",
+        ),
+        note(
+          "IW",
+          "decline",
+          pos: "n/v",
+          cpos: "v",
+          ipa: "/dɪ'klaɪn/",
+          en: "If something declines, it becomes less in quantity, importance, or strength.",
+        ),
+        note(
+          "W",
+          "fortune",
+          match: "fortunes",
+          pos: "n",
+          ipa: "/'fɔːrtʃən/",
+          en: "Someone who has a fortune has a very large amount of money. | Fortune or good fortune is good luck. Ill fortune is bad luck.",
+          zh: "财富;财产 | 运气;机遇",
+        ),
+        note(
+          "IC",
+          "at work (upon sb)",
+          match: "at work upon him",
+          zh: "在（某人）身上起作用、持续作祟",
+        ),
+      ),
+      story-sentence("This may account also for the obvious fact that his wife has ceased to love him.”", note(
+        "W",
+        "cease",
+        match: "ceased",
+        pos: "v",
+        ipa: "/siːs/",
+        en: "If you cease to do something, you stop doing it.",
+      )),
+    ),
+    story-paragraph(
+      story-sentence("“My dear Holmes!”"),
+    ),
+  )
+}
