@@ -24,6 +24,7 @@
         note(
           "W",
           "cravat",
+          match: "cravats",
           pos: "n",
           ipa: "/krə'væt/",
           en: "A cravat is a piece of folded cloth which a man wears wrapped around his neck.",
