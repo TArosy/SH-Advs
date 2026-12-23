@@ -1,4 +1,4 @@
-#import "../Template.typ": *
+#import "../template.typ": *
 #let gp14 = {
   story-group(
     story-paragraph(

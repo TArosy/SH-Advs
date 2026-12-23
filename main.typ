@@ -1,7 +1,7 @@
 // ============================================================================
 // The Adventure of the Blue Carbuncle
 // ============================================================================
-#import "Template.typ": *
+#import "template.typ": *
 #let article-title = "The Adventure of the Blue Carbuncle"
 #let article-author = "Arthur Conan Doyle"
 #show: reading-template.with(title: article-title)

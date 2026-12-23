@@ -1,4 +1,4 @@
-#import "../Template.typ": *
+#import "../template.typ": *
 // Paragraphs: 080-082
 #let gp20 = {
   story-group(
@@ -99,7 +99,7 @@
       story-sentence("Is that your hat, Mr. Baker?”"),
     ),
     story-paragraph(
-      story-sentence("“Yes, sir, that is undoubtedly my hat."),
+      story-sentence("“Yes, sir, that is undoubtedly my hat.”"),
     ),
   )
 }

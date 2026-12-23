@@ -1,25 +1,98 @@
+# -------------------------------------------------------------------------------------------------------------------------
+# The Adventure of Sherlock Holmes
+# The Adventure of Blue Carbuncle
+# -------------------------------------------------------------------------------------------------------------------------
+
+# =========================================================================================================================
+# Contents/gp01.typ: Paragraph 001
+# -------------------------------------------------------------------------------------------------------------------------
+I had called upon my friend Sherlock Holmes upon the second morning after Christmas, with the intention of wishing him the compliments of the season.
+He was lounging upon the sofa in a purple dressing-gown, a pipe-rack within his reach upon the right, and a pile of crumpled morning papers, evidently newly studied, near at hand.
+Beside the couch was a wooden chair, and on the angle of the back hung a very seedy and disreputable hard-felt hat, much the worse for wear, and cracked in several places.
+A lens and a forceps lying upon the seat of the chair suggested that the hat had been suspended in this manner for the purpose of examination.
+
+# =========================================================================================================================
+# Contents/gp02.typ: Paragraphs 002-004
+# -------------------------------------------------------------------------------------------------------------------------
+“You are engaged,” said I; “perhaps I interrupt you.”
+
+“Not at all. I am glad to have a friend with whom I can discuss my results.
+“The matter is a perfectly trivial one”—he jerked his thumb in the direction of the old hat—“but there are points in connection with it which are not entirely devoid of interest and even of instruction.
+
+I seated myself in his armchair and warmed my hands before his crackling fire, for a sharp frost had set in, and the windows were thick with the ice crystals.
+“I suppose,” I remarked, “that, homely as it looks, this thing has some deadly story linked on to it—that it is the clue which will guide you in the solution of some mystery and the punishment of some crime.”
+
+# =========================================================================================================================
+# Contents/gp03.typ: Paragraphs 005-010
+# -------------------------------------------------------------------------------------------------------------------------
+“No, no.No crime,” said Sherlock Holmes, laughing.
+“Only one of those whimsical little incidents which will happen when you have four million human beings all jostling each other within the space of a few square miles.
+Amid the action and reaction of so dense a swarm of humanity, every possible combination of events may be expected to take place, and many a little problem will be presented which may be striking and bizarre without being criminal.”
+We have already had experience of such.
+
+“So much so,” I remarked, “that of the last six cases which I have added to my notes, three have been entirely free of any legal crime.”
+
+“Precisely. You allude to my attempt to recover the Irene Adler papers, to the singular case of Miss Mary Sutherland, and to the adventure of the man with the twisted lip.
+Well, I have no doubt that this small matter will fall into the same innocent category.
+You know Peterson, the commissionaire?
+
+“Yes.”
+
+“It is to him that this trophy belongs.”
+
+“It is his hat.”
+
+# =========================================================================================================================
+# Contents/gp04.typ: Paragraph 011
+# -------------------------------------------------------------------------------------------------------------------------
+“No, no, he found it. Its owner is unknown.
+I beg that you will look upon it not as a battered billycock but as an intellectual problem.
+And, first, as to how it came here.
+It arrived upon Christmas morning, in company with a good fat goose, which is, I have no doubt, roasting at this moment in front of Peterson’s fire.
+The facts are these: about four o’clock on Christmas morning, Peterson, who, as you know, is a very honest fellow, was returning from some small jollification and was making his way homeward down Tottenham Court Road.
+In front of him he saw, in the gaslight, a tallish man, walking with a slight stagger, and carrying a white goose slung over his shoulder.
+As he reached the corner of Goodge Street, a row broke out between this stranger and a little knot of roughs.
+One of the latter knocked off the man’s hat, on which he raised his stick to defend himself and, swinging it over his head, smashed the shop window behind him.
+Peterson had rushed forward to protect the stranger from his assailants; but the man, shocked at having broken the window, and seeing an official-looking person in uniform rushing towards him, dropped his goose, took to his heels, and vanished amid the labyrinth of small streets which lie at the back of Tottenham Court Road.
+The roughs had also fled at the appearance of Peterson, so that he was left in possession of the field of battle, and also of the spoils of victory in the shape of this battered hat and a most unimpeachable Christmas goose.”
+
+# =========================================================================================================================
+# Contents/gp05.typ: Paragraphs 012-015
+# -------------------------------------------------------------------------------------------------------------------------
 “Which surely he restored to their owner?”
 
-“My dear fellow, there lies the problem. 
-It is true that ‘For Mrs. Henry Baker’ was printed upon a small card which was tied to the bird’s left leg, and it is also true that the initials ‘H. B.’ are legible upon the lining of this hat, 
+“My dear fellow, there lies the problem.
+It is true that ‘For Mrs. Henry Baker’ was printed upon a small card which was tied to the bird’s left leg, and it is also true that the initials ‘H. B.’ are legible upon the lining of this hat,
 but as there are some thousands of Bakers, and some hundreds of Henry Bakers in this city of ours, it is not easy to restore lost property to any one of them.”
 
 “What, then, did Peterson do?”
 
-“He brought round both hat and goose to me on Christmas morning, knowing that even the smallest problems are of interest to me. 
-The goose we retained until this morning, when there were signs that, in spite of the slight frost, it would be well that it should be eaten without unnecessary delay. 
+“He brought round both hat and goose to me on Christmas morning, knowing that even the smallest problems are of interest to me.
+The goose we retained until this morning, when there were signs that, in spite of the slight frost, it would be well that it should be eaten without unnecessary delay.
 Its finder has carried it off, therefore, to fulfil the ultimate destiny of a goose, while I continue to retain the hat of the unknown gentleman who lost his Christmas dinner.”
 
+# =========================================================================================================================
+# Contents/gp06.typ: Paragraphs 016-023
+# -------------------------------------------------------------------------------------------------------------------------
 “Did he not advertise?”
+
 “No.”
+
 “Then, what clue could you have as to his identity?”
+
 “Only as much as we can deduce.”
+
 “From his hat?”
+
 “Precisely.”
+
 “But you are joking. What can you gather from this old battered felt?”
+
 “Here is my lens. You know my methods. What can you gather yourself as to the individuality of the man who has worn this article?”
 
--------------------------------------------------------------------------------------------------------------------------
+# =========================================================================================================================
+# Contents/gp07.typ: Paragraphs 024-027
+# -------------------------------------------------------------------------------------------------------------------------
 I took the tattered object in my hands and turned it over rather ruefully.
 It was a very ordinary black hat of the usual round shape, hard and much the worse for wear.
 The lining had been of red silk, but was a good deal discoloured.
@@ -29,13 +102,15 @@ For the rest, it was cracked, exceedingly dusty, and spotted in several places, 
 
 “I can see nothing,” said I, handing it back to my friend.
 
-“On the contrary, Watson, you can see everything. 
-You fail, however, to reason from what you see. 
+“On the contrary, Watson, you can see everything.
+You fail, however, to reason from what you see.
 You are too timid in drawing your inferences.”
 
 “Then, pray tell me what it is that you can infer from this hat?”
 
--------------------------------------------------------------------------------------------------------------------------
+# =========================================================================================================================
+# Contents/gp08.typ: Paragraphs 028-029
+# -------------------------------------------------------------------------------------------------------------------------
 He picked it up and gazed at it in the peculiar introspective fashion which was characteristic of him.
 “It is perhaps less suggestive than it might have been,” he remarked, “and yet there are a few inferences which are very distinct, and a few others which represent at least a strong balance of probability.
 That the man was highly intellectual is of course obvious upon the face of it, and also that he was fairly well-to-do within the last three years, although he has now fallen upon evil days.
@@ -44,7 +119,9 @@ This may account also for the obvious fact that his wife has ceased to love him.
 
 “My dear Holmes!”
 
--------------------------------------------------------------------------------------------------------------------------
+# =========================================================================================================================
+# Contents/gp09.typ: Paragraphs 030-037
+# -------------------------------------------------------------------------------------------------------------------------
 “He has, however, retained some degree of self-respect,” he continued, disregarding my remonstrance.
 “He is a man who leads a sedentary life, goes out little, is out of training entirely, is middle-aged, has grizzled hair which he has had cut within the last few days, and which he anoints with lime-cream.
 These are the more patent facts which are to be deduced from his hat. Also, by the way, that it is extremely improbable that he has gas laid on in his house.”
@@ -68,9 +145,11 @@ It is a hat of the very best quality.
 Look at the band of ribbed silk and the excellent lining.
 If this man could afford to buy so expensive a hat three years ago, and has had no hat since, then he has assuredly gone down in the world.”
 
--------------------------------------------------------------------------------------------------------------------------
 “Well, that is clear enough, certainly. But how about the foresight and the moral retrogression?”
 
+# =========================================================================================================================
+# Contents/gp10.typ: Paragraphs 038-039
+# -------------------------------------------------------------------------------------------------------------------------
 Sherlock Holmes laughed.
 “Here is the foresight,” said he putting his finger upon the little disc and loop of the hat-securer.
 “They are never sold upon hats.
@@ -80,7 +159,9 @@ On the other hand, he has endeavoured to conceal some of these stains upon the f
 
 “Your reasoning is certainly plausible.”
 
--------------------------------------------------------------------------------------------------------------------------
+# =========================================================================================================================
+# Contents/gp11.typ: Paragraphs 040-042
+# -------------------------------------------------------------------------------------------------------------------------
 “The further points, that he is middle-aged, that his hair is grizzled, that it has been recently cut, and that he uses lime-cream, are all to be gathered from a close examination of the lower part of the lining.
 The lens discloses a large number of hair-ends, clean cut by the scissors of the barber.
 They all appear to be adhesive, and there is a distinct odour of lime-cream.
@@ -91,7 +172,9 @@ This dust, you will observe, is not the gritty, grey dust of the street but the 
 “This hat has not been brushed for weeks.
 When I see you, my dear Watson, with a week’s accumulation of dust upon your hat, and when your wife allows you to go out in such a state, I shall fear that you also have been unfortunate enough to lose your wife’s affection.”
 
--------------------------------------------------------------------------------------------------------------------------
+# =========================================================================================================================
+# Contents/gp12.typ: Paragraphs 043-047
+# -------------------------------------------------------------------------------------------------------------------------
 “But he might be a bachelor.”
 
 “Nay, he was bringing home the goose as a peace-offering to his wife. Remember the card upon the bird’s leg.”
@@ -105,18 +188,22 @@ Are you satisfied?”
 “Well, it is very ingenious,” said I, laughing;
 “but since, as you said just now, there has been no crime committed, and no harm done save the loss of a goose, all this seems to be rather a waste of energy.”
 
--------------------------------------------------------------------------------------------------------------------------
+# =========================================================================================================================
+# Contents/gp13.typ: Paragraphs 048-051
+# -------------------------------------------------------------------------------------------------------------------------
 Sherlock Holmes had opened his mouth to reply, when the door flew open, and Peterson, the commissionaire, rushed into the apartment with flushed cheeks and the face of a man who is dazed with astonishment.
 
 “The goose, Mr. Holmes! The goose, sir!” he gasped.
 
-“Eh? What of it, then? Has it returned to life and flapped off through the kitchen window?” 
+“Eh? What of it, then? Has it returned to life and flapped off through the kitchen window?”
 Holmes twisted himself round upon the sofa to get a fairer view of the man’s excited face.
 
 “See here, sir! See what my wife found in its crop!”
 He held out his hand and displayed upon the centre of the palm a brilliantly scintillating blue stone, rather smaller than a bean in size, but of such purity and radiance that it twinkled like an electric point in the dark hollow of his hand.
 
--------------------------------------------------------------------------------------------------------------------------
+# =========================================================================================================================
+# Contents/gp14.typ: Paragraphs 052-056
+# -------------------------------------------------------------------------------------------------------------------------
 Sherlock Holmes sat up with a whistle.
 “By Jove, Peterson!” said he,
 “this is treasure trove indeed.
@@ -132,7 +219,9 @@ I suppose you know what you have got?”
 I ought to know its size and shape, seeing that I have read the advertisement about it in The Times every day lately.
 It is absolutely unique, and its value can only be conjectured, but the reward offered of £1000 is certainly not within a twentieth part of the market price.”
 
--------------------------------------------------------------------------------------------------------------------------
+# =========================================================================================================================
+# Contents/gp15.typ: Paragraphs 057-060
+# -------------------------------------------------------------------------------------------------------------------------
 “A thousand pounds! Great Lord of mercy!”
 The commissionaire plumped down into a chair and stared from one to the other of us.
 
@@ -143,9 +232,12 @@ The commissionaire plumped down into a chair and stared from one to the other of
 “Precisely so, on December 22nd, just five days ago.
 John Horner, a plumber, was accused of having abstracted it from the lady’s jewel-case.
 The evidence against him was so strong that the case has been referred to the Assizes.
-I have some account of the matter here, I believe.” He rummaged amid his newspapers, glancing over the dates, until at last he smoothed one out, doubled it over, and read the following paragraph:
+I have some account of the matter here, I believe.”
+He rummaged amid his newspapers, glancing over the dates, until at last he smoothed one out, doubled it over, and read the following paragraph:
 
--------------------------------------------------------------------------------------------------------------------------
+# =========================================================================================================================
+# Contents/gp16.typ: Paragraph 061
+# -------------------------------------------------------------------------------------------------------------------------
 “Hotel Cosmopolitan Jewel Robbery.
 John Horner, 26, plumber, was brought up upon the charge of having upon the 22nd inst.
 abstracted from the jewel-case of the Countess of Morcar the valuable gem known as the blue carbuncle.
@@ -158,7 +250,9 @@ Inspector Bradstreet, B division, gave evidence as to the arrest of Horner, who 
 Evidence of a previous conviction for robbery having been given against the prisoner, the magistrate refused to deal summarily with the offence, but referred it to the Assizes.
 Horner, who had shown signs of intense emotion during the proceedings, fainted away at the conclusion and was carried out of court.”
 
--------------------------------------------------------------------------------------------------------------------------
+# =========================================================================================================================
+# Contents/gp17.typ: Paragraphs 062-065
+# -------------------------------------------------------------------------------------------------------------------------
 “Hum! So much for the police-court,” said Holmes thoughtfully, tossing aside the paper.
 “The question for us now to solve is the sequence of events leading from a rifled jewel-case at one end to the crop of a goose in Tottenham Court Road at the other.
 You see, Watson, our little deductions have suddenly assumed a much more important and less innocent aspect.
@@ -176,7 +270,9 @@ That is clear and concise.”
 
 “Very. But will he see it?”
 
--------------------------------------------------------------------------------------------------------------------------
+# =========================================================================================================================
+# Contents/gp18.typ: Paragraphs 066-070
+# -------------------------------------------------------------------------------------------------------------------------
 “Well, he is sure to keep an eye on the papers, since, to a poor man, the loss was a heavy one.
 He was clearly so scared by his mischance in breaking the window and by the approach of Peterson that he thought of nothing but flight, but since then he must have bitterly regretted the impulse which caused him to drop his bird.
 Then, again, the introduction of his name will cause him to see it, for everyone who knows him will direct his attention to it.
@@ -191,7 +287,9 @@ Here you are, Peterson, run down to the advertising agency and have this put in 
 “Ah, yes, I shall keep the stone. Thank you.
 And, I say, Peterson, just buy a goose on your way back and leave it here with me, for we must have one to give to this gentleman in place of the one which your family is now devouring.”
 
--------------------------------------------------------------------------------------------------------------------------
+# =========================================================================================================================
+# Contents/gp19.typ: Paragraphs 071-079
+# -------------------------------------------------------------------------------------------------------------------------
 When the commissionaire had gone, Holmes took up the stone and held it against the light.
 “It’s a bonny thing,” said he. “Just see how it glints and sparkles.
 Of course it is a nucleus and focus of crime.
@@ -224,7 +322,9 @@ But I shall come back in the evening at the hour you have mentioned, for I shoul
 I dine at seven. There is a woodcock, I believe.
 By the way, in view of recent occurrences, perhaps I ought to ask Mrs. Hudson to examine its crop.”
 
--------------------------------------------------------------------------------------------------------------------------
+# =========================================================================================================================
+# Contents/gp20.typ: Paragraphs 080-082
+# -------------------------------------------------------------------------------------------------------------------------
 I had been delayed at a case, and it was a little after half-past six when I found myself in Baker Street once more.
 As I approached the house I saw a tall man in a Scotch bonnet with a coat which was buttoned up to his chin waiting outside in the bright semicircle which was thrown from the fanlight.
 Just as I arrived the door was opened, and we were shown up together to Holmes’ room.
@@ -237,7 +337,9 @@ Is that your hat, Mr. Baker?”
 
 “Yes, sir, that is undoubtedly my hat.”
 
--------------------------------------------------------------------------------------------------------------------------
+# =========================================================================================================================
+# Contents/gp21.typ: Paragraphs 083-084
+# -------------------------------------------------------------------------------------------------------------------------
 He was a large man with rounded shoulders, a massive head, and a broad, intelligent face, sloping down to a pointed beard of grizzled brown.
 A touch of red in nose and cheeks, with a slight tremor of his extended hand, recalled Holmes’ surmise as to his habits.
 His rusty black frock-coat was buttoned right up in front, with the collar turned up, and his lank wrists protruded from his sleeves without a sign of cuff or shirt.
@@ -246,24 +348,26 @@ He spoke in a slow staccato fashion, choosing his words with care, and gave the 
 “We have retained these things for some days,” said Holmes, “because we expected to see an advertisement from you giving your address.
 I am at a loss to know now why you did not advertise.”
 
--------------------------------------------------------------------------------------------------------------------------
+# =========================================================================================================================
+# Contents/gp22.typ: Paragraphs 085-089
+# -------------------------------------------------------------------------------------------------------------------------
 Our visitor gave a rather shamefaced laugh.
 “Shillings have not been so plentiful with me as they once were,” he remarked.
 “I had no doubt that the gang of roughs who assaulted me had carried off both my hat and the bird.
 I did not care to spend more money in a hopeless attempt at recovering them.”
 
-“Very naturally.
-By the way, about the bird, we were compelled to eat it.”
+“Very naturally. By the way, about the bird, we were compelled to eat it.”
 
-“To eat it!”
-Our visitor half rose from his chair in his excitement.
+“To eat it!” Our visitor half rose from his chair in his excitement.
 
 “Yes, it would have been of no use to anyone had we not done so.
 But I presume that this other goose upon the sideboard, which is about the same weight and perfectly fresh, will answer your purpose equally well?”
 
 “Oh, certainly, certainly,” answered Mr. Baker with a sigh of relief.
 
--------------------------------------------------------------------------------------------------------------------------
+# =========================================================================================================================
+# Contents/gp23.typ: Paragraphs 090-093
+# -------------------------------------------------------------------------------------------------------------------------
 “Of course, we still have the feathers, legs, crop, and so on of your own bird, so if you wish-”
 
 The man burst into a hearty laugh.
@@ -278,9 +382,11 @@ Sherlock Holmes glanced sharply across at me with a slight shrug of his shoulder
 “By the way, would it bore you to tell me where you got the other one from?
 I am somewhat of a fowl fancier, and I have seldom seen a better grown goose.”
 
--------------------------------------------------------------------------------------------------------------------------
+# =========================================================================================================================
+# Contents/gp24.typ: Paragraphs 094-098
+# -------------------------------------------------------------------------------------------------------------------------
 “Certainly, sir,” said Baker, who had risen and tucked his newly gained property under his arm.
-“There are a few of us who frequent the Alpha Inn, near the Museum-we are to be found in the Museum itself during the day, you understand.
+“There are a few of us who frequent the Alpha Inn, near the Museum - we are to be found in the Museum itself during the day, you understand.
 This year our good host, Windigate by name, instituted a goose club, by which, on consideration of some few pence every week, we were each to receive a bird at Christmas.
 My pence were duly paid, and the rest is familiar to you.
 I am much indebted to you, sir, for a Scotch bonnet is fitted neither to my years nor my gravity.”
@@ -296,7 +402,9 @@ Are you hungry, Watson?”
 
 “By all means.”
 
--------------------------------------------------------------------------------------------------------------------------
+# =========================================================================================================================
+# Contents/gp25.typ: Paragraphs 099-108
+# -------------------------------------------------------------------------------------------------------------------------
 It was a bitter night, so we drew on our ulsters and wrapped cravats about our throats.
 Outside, the stars were shining coldly in a cloudless sky, and the breath of the passers-by blew out into smoke like so many pistol shots.
 Our footfalls rang out crisply and loudly as we swung through the doctors’ quarter, Wimpole Street, Harley Street, and so through Wigmore Street into Oxford Street.
@@ -321,9 +429,11 @@ Holmes pushed open the door of the private bar and ordered two glasses of beer f
 
 “Ah! I don’t know him.
 Well, here’s your good health landlord, and prosperity to your house.
-Good-night.”
+Good-night.
 
--------------------------------------------------------------------------------------------------------------------------
+# =========================================================================================================================
+# Contents/gp26.typ: Paragraphs 109-110
+# -------------------------------------------------------------------------------------------------------------------------
 “Now for Mr. Breckinridge,” he continued, buttoning up his coat as we came out into the frosty air.
 “Remember, Watson that though we have so homely a thing as a goose at one end of this chain, we have at the other a man who will certainly get seven years’ penal servitude unless we can establish his innocence.
 It is possible that our inquiry may but confirm his guilt; but, in any case, we have a line of investigation which has been missed by the police, and which a singular chance has placed in our hands.
@@ -333,7 +443,9 @@ Faces to the south, then, and quick march!”
 We passed across Holborn, down Endell Street, and so through a zigzag of slums to Covent Garden Market.
 One of the largest stalls bore the name of Breckinridge upon it, and the proprietor a horsey-looking man, with a sharp face and trim side-whiskers was helping a boy to put up the shutters.
 
--------------------------------------------------------------------------------------------------------------------------
+# =========================================================================================================================
+# Contents/gp27.typ: Paragraphs 111-126
+# -------------------------------------------------------------------------------------------------------------------------
 “Good-evening. It’s a cold night,” said Holmes.
 
 The salesman nodded and shot a questioning glance at my companion.
@@ -368,7 +480,9 @@ I should like to know who sold you the geese which you supplied to the Alpha.”
 “Oh, it is a matter of no importance;
 but I don’t know why you should be so warm over such a trifle.”
 
--------------------------------------------------------------------------------------------------------------------------
+# =========================================================================================================================
+# Contents/gp28.typ: Paragraphs 127-128
+# -------------------------------------------------------------------------------------------------------------------------
 “Warm! You’d be as warm, maybe, if you were as pestered as I am.
 When I pay good money for a good article there should be an end of the business;
 but it’s ‘Where are the geese?’ and ‘Who did you sell the geese to?’ and ‘What will you take for the geese?’
@@ -378,7 +492,9 @@ One would think they were the only geese in the world, to hear the fuss that is 
 “If you won’t tell us the bet is off, that is all.
 But I’m always ready to back my opinion on a matter of fowls, and I have a fiver on it that the bird I ate is country bred.”
 
--------------------------------------------------------------------------------------------------------------------------
+# =========================================================================================================================
+# Contents/gp29.typ: Paragraphs 129-137
+# -------------------------------------------------------------------------------------------------------------------------
 “Well, then, you’ve lost your fiver, for it’s town bred,” snapped the salesman.
 
 “It’s nothing of the kind.”
@@ -399,7 +515,9 @@ But I’ll have a sovereign on with you, just to teach you not to be obstinate.�
 
 The salesman chuckled grimly. “Bring me the books, Bill,” said he.
 
--------------------------------------------------------------------------------------------------------------------------
+# =========================================================================================================================
+# Contents/gp30.typ: Paragraphs 138-149
+# -------------------------------------------------------------------------------------------------------------------------
 The small boy brought round a small thin volume and a great greasy-backed one, laying them out together beneath the hanging lamp.
 
 “Now then, Mr. Cocksure,” said the salesman,
@@ -432,7 +550,9 @@ And underneath?”
 
 “What have you to say now?”
 
--------------------------------------------------------------------------------------------------------------------------
+# =========================================================================================================================
+# Contents/gp31.typ: Paragraphs 150-151
+# -------------------------------------------------------------------------------------------------------------------------
 Sherlock Holmes looked deeply chagrined.
 He drew a sovereign from his pocket and threw it down upon the slab, turning away with the air of a man whose disgust is too deep for words.
 A few yards off he stopped under a lamp-post and laughed in the hearty, noiseless fashion which was peculiar to him.
@@ -442,7 +562,9 @@ A few yards off he stopped under a lamp-post and laughed in the hearty, noiseles
 Well, Watson, we are, I fancy, nearing the end of our quest, and the only point which remains to be determined is whether we should go on to this Mrs. Oakshott to-night, or whether we should reserve it for to-morrow.
 It is clear from what that surly fellow said that there are others besides ourselves who are anxious about the matter, and I should-”
 
--------------------------------------------------------------------------------------------------------------------------
+# =========================================================================================================================
+# Contents/gp32.typ: Paragraphs 152-157
+# -------------------------------------------------------------------------------------------------------------------------
 His remarks were suddenly cut short by a loud hubbub which broke out from the stall which we had just left.
 Turning round we saw a little rat-faced fellow standing in the centre of the circle of yellow light which was thrown by the swinging lamp, while Breckinridge, the salesman, framed in the door of his stall, was shaking his fists fiercely at the cringing figure.
 
@@ -463,12 +585,6 @@ I’ve had enough of it.
 Get out of this!”
 He rushed fiercely forward, and the inquirer flitted away into the darkness.
 
--------------------------------------------------------------------------------------------------------------------------
-
-
-
--------------------------------------------------------------------------------------------------------------------------
-
-
-
--------------------------------------------------------------------------------------------------------------------------
+# =========================================================================================================================
+# Contents/gp33.typ: Paragraphs 158-1
+# -------------------------------------------------------------------------------------------------------------------------

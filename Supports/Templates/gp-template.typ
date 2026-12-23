@@ -1,6 +1,6 @@
-#import "../Template.typ": *
+#import "../../template.typ": *
 // Paragraphs: 000-000
-#let gp20 = {
+#let gp0 = {
   story-group(
     story-paragraph(
       story-sentence(""),

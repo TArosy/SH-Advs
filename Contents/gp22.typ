@@ -1,4 +1,4 @@
-#import "../Template.typ": *
+#import "../template.typ": *
 // Paragraphs: 085-089
 #let gp22 = {
   story-group(
@@ -139,7 +139,7 @@
     ),
     story-paragraph(
       story-sentence(
-        "“Oh, certainly, certainly,” answered Mr. Baker with a sigh of relief",
+        "“Oh, certainly, certainly,” answered Mr. Baker with a sigh of relief.",
         note(
           "W",
           "certainly",

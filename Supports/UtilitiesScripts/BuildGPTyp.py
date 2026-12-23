@@ -7,6 +7,8 @@ def build_typst_story(txt_path: str, out_path: str = None, gp_num:str = "00"):
 
     for line in lines:
         stripped = line.strip()
+        if stripped.startswith("#"):   # 新增：跳过块头注释
+            continue
         if not stripped:
             # 遇到空行，结束当前段落
             if current_sentences:
