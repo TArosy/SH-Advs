@@ -154,7 +154,7 @@
         ),
         note("I", "a man of learning and letters", zh: "饱学之士，有学识、懂文学的人"),
         note("P", "had had", zh: "过去完成时（had + 过去分词 had），意思是 “曾经遭受过”"),
-        note("I", "ill‑usage", zh: "亏待、苛待，遭遇不公对待"),
+        note("I", "ill‑usage", match: "ill", zh: "亏待、苛待，遭遇不公对待"),
         note("I", "at the hands of fortune", zh: "被命运(捉弄、亏待)"),
       ),
     ),

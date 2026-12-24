@@ -1,4 +1,5 @@
 #import "../template.typ": *
+// Paragraphs: 061
 #let gp16 = {
   story-group(
     story-paragraph(
@@ -39,6 +40,7 @@
         note(
           "KI",
           "the 22nd inst.",
+          match: "the 22nd inst",
           en: "the 22nd of the present month",
           zh: "（旧式报刊 / 公文缩写）. prox. (proximo 下月)、ult.(ultimo 上月)，现在基本不用。",
         ),
@@ -119,6 +121,7 @@
         note(
           "KW",
           "transpire",
+          match: "transpired",
           pos: "v",
           ipa: "/træn'spaɪə/",
           en: "When it transpires that something is the case, people discover that it is the case.",
@@ -277,7 +280,7 @@
         note(
           "W",
           "faint",
-          match: "",
+          match: "fainted",
           pos: "adj/v",
           cpos: "v",
           ipa: "/feɪnt/",

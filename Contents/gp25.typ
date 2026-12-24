@@ -132,7 +132,7 @@
         note("IP", "a quarter of an hour", zh: "一刻钟(15分钟)"),
         note("P", "public-house", zh: "（英式）酒馆，小酒吧，常简写为 pub"),
         note("IC", "at the corner of", zh: "在……的拐角"),
-        note("C", "run down into", zh: "延伸通向（街道一路往下通往某处）"),
+        note("C", "run down into", match: "runs down into", zh: "延伸通向（街道一路往下通往某处）"),
       ),
       story-sentence(
         "Holmes pushed open the door of the private bar and ordered two glasses of beer from the ruddy-faced, white-aproned landlord.",

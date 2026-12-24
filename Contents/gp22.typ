@@ -90,7 +90,7 @@
           ipa: "",
           en: "When you rise, you stand up.",
         ),
-        note("IC", "in one`s excitement", match: "in his excitment", zh: "激动之下，因为激动"),
+        note("IC", "in one`s excitement", match: "in his excitement", zh: "激动之下，因为激动"),
       ),
     ),
     story-paragraph(

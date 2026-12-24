@@ -17,7 +17,7 @@
           en: "A bonnet is a hat with ribbons that are tied under the chin. Bonnets are now worn by babies. In the past, they were also worn by women. | The bonnet of a car is the metal cover over the engine at the front.",
           zh: "(用带子系于颏下的)童帽，旧时女帽",
         ),
-        note("P", "buttoned upon to his chin", zh: "扣子扣到下巴，裹得很严实"),
+        note("P", "buttoned up to his chin", zh: "扣子扣到下巴，裹得很严实"),
         note(
           "W",
           "chin",

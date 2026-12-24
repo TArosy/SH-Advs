@@ -1,4 +1,5 @@
 #import "../template.typ": *
+// Paragraphs: 066-070
 #let gp18 = {
   story-group(
     story-paragraph(

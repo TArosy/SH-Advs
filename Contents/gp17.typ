@@ -1,4 +1,5 @@
 #import "../template.typ": *
+// Paragraphs: 062-065
 #let gp17 = {
   story-group(
     story-paragraph(
@@ -60,7 +61,9 @@
       ),
       story-sentence(
         "So now we must set ourselves very seriously to finding this gentleman and ascertaining what part he has played in this little mystery.",
-        note("IC", "set oneself to doing sth", zh: "静下心、投入精力去做; 着手去做某事"),
+        note("IC", "set oneself to doing sth", 
+          match: "set ourselves",
+         zh: "静下心、投入精力去做; 着手去做某事"),
         note(
           "W",
           "serious",
@@ -72,6 +75,7 @@
         note(
           "W",
           "ascertain",
+          match: "ascertaining",
           pos: "v",
           ipa: "/ˌæsər'teɪn/",
           en: "If you ascertain the truth about something, you find out what it is, especially by making a deliberate effort to do so.",

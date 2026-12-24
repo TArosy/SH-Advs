@@ -6,6 +6,7 @@
       story-sentence("“Well, then, you’ve lost your fiver, for it’s town bred,” snapped the salesman.", note(
         "W",
         "snap",
+        match: "snapped",
         pos: "v",
         ipa: "/snæp/",
         en: "f someone snaps at you, they speak to you in a sharp, unfriendly way.",

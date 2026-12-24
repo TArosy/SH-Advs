@@ -42,8 +42,8 @@ def build_typst_story(txt_path: str, out_path: str = None, gp_num:str = "00"):
 
 
 if __name__ == "__main__":
-    gp_num = 32
-    in_file = ".\\TxtToGPTyp\\input.txt"
-    out_file = f".\\TxtToGPTyp\\gp{gp_num}.typ"
+    gp_num = 34
+    in_file = f".\\Supports\\UtilitiesScripts\\input.txt"
+    out_file = f".\\Supports\\UtilitiesScripts\\gp{gp_num}.typ"
     res = build_typst_story(in_file, out_file, gp_num)
     print(res)

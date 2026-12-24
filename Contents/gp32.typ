@@ -123,7 +123,7 @@
       story-sentence("Did I buy the geese off you?”", note(
         "W",
         "buy sth off sb",
-        match: "buy geese off you",
+        match: "buy geese off",
         pos: "从某人手里买下某物",
       )),
     ),

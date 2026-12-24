@@ -38,8 +38,8 @@
 // gp31-gp40
 #import "Contents/gp31.typ": gp31
 #import "Contents/gp32.typ": gp32
-// #import "Contents/gp33.typ": gp33
-// #import "Contents/gp34.typ": gp34
+#import "Contents/gp33.typ": gp33
+#import "Contents/gp34.typ": gp34
 // #import "Contents/gp35.typ": gp35
 // #import "Contents/gp36.typ": gp36
 // #import "Contents/gp37.typ": gp37
@@ -86,8 +86,8 @@
   // gp31-gp40
   gp31,
   gp32,
-  // gp33,
-  // gp34,
+  gp33,
+  gp34,
   // gp35,
   // gp36,
   // gp37,

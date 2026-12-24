@@ -27,7 +27,7 @@
           en: "If you make a fuss or kick up a fuss about something, you become angry or excited about it and complain. | Fuss is anxious or excited behaviour which serves no useful purpose.",
           zh: "引起骚动;大吵大闹;大发牢骚",
         ),
-        note("IC", "make a fuss over sth", zh: "为某事大肆闹腾、小题大做"),
+        note("IC", "make a fuss over sth", match: "that is made over", zh: "为某事大肆闹腾、小题大做"),
       ),
     ),
     story-paragraph(

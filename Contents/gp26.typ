@@ -63,7 +63,7 @@
       )),
       story-sentence("Faces to the south, then, and quick march!”", note(
         "IC",
-        "quick match",
+        "quick march",
         zh: "英式口令，快步走、齐步快走，这里是福尔摩斯打趣的说法，不是真军队操练",
       )),
     ),

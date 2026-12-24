@@ -1,4 +1,5 @@
 #import "../template.typ": *
+// Paragraphs: 071-079
 #let gp19 = {
   story-group(
     story-paragraph(
@@ -51,6 +52,7 @@
         note(
           "W",
           "bait",
+          match: "baits",
           pos: "n",
           ipa: "/beɪt/",
           en: "Bait is food which you put on a hook or in a trap in order to catch fish or animals.",
@@ -225,7 +227,7 @@
     story-paragraph(
       story-sentence(
         "“In that case I shall continue my professional round.",
-        note("P", "In thet case", zh: "既然这样"),
+        note("P", "In that case", zh: "既然这样"),
         note(
           "KP",
           "professional round",

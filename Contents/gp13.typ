@@ -1,4 +1,5 @@
 #import "../template.typ": *
+// Paragraphs: 048-051
 #let gp13 = {
   story-group(
     story-paragraph(
@@ -7,6 +8,7 @@
         note(
           "IC",
           "fly open",
+          match: "flew open",
           zh: "fly-v,open-adj; 短语动词:（门、窗等）猛地弹开、一下子敞开，强调动作迅速、突然，带冲击力",
         ),
         note(

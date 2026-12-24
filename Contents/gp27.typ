@@ -11,6 +11,7 @@
         note(
           "IW",
           "nod",
+          match: "nodded",
           pos: "v",
           ipa: "/nɑːd/",
           en: "If you nod, you move your head downwards and upwards to show that you are answering 'yes' to a question, or to show agreement, understanding, or approval.",

@@ -73,7 +73,12 @@
     story-paragraph(
       story-sentence(
         "“When you see a man with whiskers of that cut and the ‘Pink ’un’ protruding out of his pocket, you can always draw him by a bet,” said he.",
-        note("P", "the ‘Pink ’un’", zh: "旧时英国一份体育小报，纸张是淡粉色，俗称 the Pink 'Un，这里保留原名"),
+        note(
+          "P",
+          "the ‘Pink ’un’",
+          match: "Pink",
+          zh: "旧时英国一份体育小报，纸张是淡粉色，俗称 the Pink 'Un，这里保留原名",
+        ),
         note(
           "W",
           "protrude",

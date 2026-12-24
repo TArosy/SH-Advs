@@ -8,7 +8,7 @@
         note(
           "IC",
           "pick up",
-          match: "picked up",
+          match: "picked it up",
           en: "When you pick something up, you lift it up.",
           zh: "拿起；提起；拾起；捡起",
         ),
