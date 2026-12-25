@@ -45,7 +45,12 @@
 #import "Contents/gp37.typ": gp37
 #import "Contents/gp38.typ": gp38
 #import "Contents/gp39.typ": gp39
-// #import "Contents/gp40.typ": gp40
+#import "Contents/gp40.typ": gp40
+// gp41-gp44
+#import "Contents/gp41.typ": gp41
+#import "Contents/gp42.typ": gp42
+#import "Contents/gp43.typ": gp43
+#import "Contents/gp44.typ": gp44
 
 
 //----------------------------------------------------------------------------------------
@@ -93,5 +98,10 @@
   gp37,
   gp38,
   gp39,
-  // gp40,
+  gp40,
+  // gp41-gp44
+  gp41,
+  gp42,
+  gp43,
+  gp44,
 )
