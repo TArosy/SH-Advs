@@ -43,6 +43,7 @@
       story-sentence(
         "“When Horner had been arrested, it seemed to me that it would be best for me to get away with the stone at once, for I did not know at what moment the police might not take it into their heads to search me and my room.",
         note("IC", "get away", en: "If you get away, you succeed in leaving a place or a person's company."),
+        note("IC", "at once", en: "If you do something at once, you do it immediately.", zh: "立即；马上"),
         note("IC", "at what moment", zh: "什么时候"),
         note(
           "IC",

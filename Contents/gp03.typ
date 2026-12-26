@@ -86,6 +86,7 @@
           ipa: "/ə'luːd/",
           en: "If you allude to something, you mention it in an indirect way.",
         ),
+        note("W", "singular", pos: "adj", ipa: "/'sɪŋɡjələr/", en: "Singular means very great and remarkable."),
       ),
       story-sentence(
         "Well, I have no doubt that this small matter will fall into the same innocent category.",

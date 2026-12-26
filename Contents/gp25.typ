@@ -35,8 +35,8 @@
           match: "throats",
           pos: "n",
           ipa: "/θroʊt/",
-          en: "Your throat is the front part of your neck.",
-          zh: "喉部;颈前部",
+          en: "Your throat is the back of your mouth and the top part of the tubes that go down into your stomach and your lungs. | Your throat is the front part of your neck.",
+          zh: "咽喉;喉咙;嗓子 | 喉部;颈前部",
         ),
       ),
       story-sentence(
@@ -87,7 +87,7 @@
         "Our footfalls rang out crisply and loudly as we swung through the doctors’ quarter, Wimpole Street, Harley Street, and so through Wigmore Street into Oxford Street.",
         note(
           "W",
-          "foorfall",
+          "footfall",
           match: "footfalls",
           pos: "n",
           ipa: "/'fʊtfɔːl/",

@@ -54,7 +54,6 @@
           ipa: "/ɡɪlt/",
           en: "Guilt is the fact that you have done something wrong or illegal.",
         ),
-        note("W", "singular", pos: "adj", ipa: "/'sɪŋɡjələr/", en: "Singular means very great and remarkable."),
       ),
       story-sentence("Let us follow it out to the bitter end.", note(
         "IC",

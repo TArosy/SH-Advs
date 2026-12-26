@@ -29,7 +29,7 @@
           en: "Intellectual means involving a person's ability to think and to understand ideas and information.",
         ),
       ),
-      story-sentence("And, first, as to how it came here."),
+      story-sentence("And, first, as to how it came here.", note("IC", "as to", zh: "关于")),
       story-sentence(
         "It arrived upon Christmas morning, in company with a good fat goose, which is, I have no doubt, roasting at this moment in front of Peterson’s fire.",
         note(
