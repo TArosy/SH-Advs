@@ -121,10 +121,10 @@
         zh: "固定句式，这事与你何干、跟你有什么关系",
       )),
       story-sentence("Did I buy the geese off you?”", note(
-        "W",
+        "C",
         "buy sth off sb",
-        match: "buy geese off",
-        pos: "从某人手里买下某物",
+        match: "buy the geese off",
+        zh: "从某人手里买下某物",
       )),
     ),
     story-paragraph(

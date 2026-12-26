@@ -90,7 +90,7 @@
         "If you will have the goodness to touch the bell, Doctor, we will begin another investigation, in which, also a bird will be the chief feature.”",
         note(
           "C",
-          "have the goofness to do sth",
+          "have the goodness to do sth",
           match: "have the goodness to",
           zh: "老式客套说法，劳烦 / 请费心做某事",
         ),

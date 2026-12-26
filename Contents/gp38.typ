@@ -144,7 +144,14 @@
           ipa: "/'mɜːrsi/",
           en: "If someone in authority shows mercy, they choose not to harm someone they have power over, or they forgive someone they have the right to punish.",
         ),
-        note("W", "shriek", match: "shrieked", pos: "v", ipa: "/ʃriːk/", en: "When someone shrieks, they make a short, very loud cry."),
+        note(
+          "W",
+          "shriek",
+          match: "shrieked",
+          pos: "v",
+          ipa: "/ʃriːk/",
+          en: "When someone shrieks, they make a short, very loud cry.",
+        ),
       ),
       story-sentence("“Think of my father! Of my mother! It would break their hearts.", note(
         "IC",
@@ -171,7 +178,7 @@
         note(
           "I",
           "Bible",
-          pos: "The Bible is the holy book on which the Jewish and Christian religions are based.",
+          en: "The Bible is the holy book on which the Jewish and Christian religions are based.",
           zh: "《圣经》",
         ),
       ),

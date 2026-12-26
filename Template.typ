@@ -28,6 +28,30 @@
 #let right-locator-offset = 4em
 #let left-marker-width = 4em
 
+// ---------- 词级双向链接 ----------
+// 试点范围：只给 P001-P010（gp01-gp03）生成链接；铺全篇时把 word-link-range 改成 none。
+// word-link-range 是闭区间 (起段号, 止段号)。
+#let word-link-range = none
+// 被链接的词是否加虚线下划线（唯一提示"可点"的视觉手段，PDF 里没有悬停效果）。
+#let word-link-underline = false
+#let word-link-stroke = (paint: rgb("#B3B3B3"), thickness: 0.45pt, dash: "dotted")
+
+#let word-links-enabled(paragraph-number) = {
+  if word-link-range == none { true } else {
+    paragraph-number >= word-link-range.at(0) and paragraph-number <= word-link-range.at(1)
+  }
+}
+
+// 标签键 = 句 ID + 该 note 在句内的序号。原文区和精读区遍历的都是同一个
+// item.notes，顺序必然一致，因此两侧能各自算出同一把键，无需预扫描。
+#let link-key(id, index) = id + "-" + str(index)
+#let word-label(id, index) = label("src-" + link-key(id, index))
+#let note-label(id, index) = label("note-" + link-key(id, index))
+
+// 分组级双向链接：以该组的起始段号为键，原文区分隔线右侧标记 ↔ 精读区 "Paragraphs: xxx-yyy/zzz" 标题。
+#let group-src-label(start) = label("grp-src-" + str(start))
+#let group-study-label(start) = label("grp-study-" + str(start))
+
 #let reading-header(title) = align(center)[
   #text(font: "Consolas", size: 8.5pt)[#title]
 ]
@@ -206,8 +230,39 @@
   hits
 }
 
-#let render-highlighted-sentence(sentence-text, notes) = {
+// 判断哪些 note 真正占据了它自己那段文字（既不是被更短的重叠命中挤掉，
+// 也没有被别的命中从内部切开）。只有这些 note 才允许生成双向链接：否则
+// 原文区会出现"有链接但标签不存在"或标签重复，Typst 会直接报错。
+#let linkable-note-hits(sentence-text, notes) = {
+  let raw = ()
+  for (index, item) in notes.enumerate() {
+    let found = find-first-match(sentence-text, item.match-form)
+    if found != none {
+      raw.push((index: index, start: found.start, end: found.end))
+    }
+  }
+  let linkable = ()
+  for hit in raw {
+    let covering = raw.filter(other => other.start <= hit.start and other.end >= hit.end)
+    let winner = covering.sorted(key: other => (other.end - other.start, other.index)).first()
+    let split = raw.any(other => other.index != hit.index and other.start >= hit.start and other.end <= hit.end)
+    if winner.index == hit.index and not split {
+      linkable.push(hit)
+    }
+  }
+  linkable
+}
+
+#let find-linkable(linkable, start, end) = {
+  for entry in linkable {
+    if entry.start == start and entry.end == end { return entry.index }
+  }
+  none
+}
+
+#let render-highlighted-sentence(sentence-text, notes, id: none, links: false) = {
   let hits = collect-note-hits(sentence-text, notes)
+  let linkable = if links and id != none { linkable-note-hits(sentence-text, notes) } else { () }
   let boundaries = ()
   for hit in hits {
     boundaries.push(hit.start)
@@ -230,30 +285,44 @@
       let end = unique-boundaries.at(index + 1)
 
       if start > cursor {
-        pieces.push((kind: "plain", value: sentence-text.slice(cursor, start), item: none))
+        pieces.push((kind: "plain", value: sentence-text.slice(cursor, start), item: none, link: none))
       }
 
       let active = hits.filter(hit => hit.start <= start and hit.end >= end)
       if active.len() == 0 {
-        pieces.push((kind: "plain", value: sentence-text.slice(start, end), item: none))
+        pieces.push((kind: "plain", value: sentence-text.slice(start, end), item: none, link: none))
       } else {
         let chosen = active.sorted(key: hit => hit.end - hit.start).first()
-        pieces.push((kind: "marked", value: sentence-text.slice(start, end), item: chosen.item))
+        pieces.push((
+          kind: "marked",
+          value: sentence-text.slice(start, end),
+          item: chosen.item,
+          link: find-linkable(linkable, start, end),
+        ))
       }
       cursor = end
     }
   }
 
   if cursor < sentence-text.len() {
-    pieces.push((kind: "plain", value: sentence-text.slice(cursor), item: none))
+    pieces.push((kind: "plain", value: sentence-text.slice(cursor), item: none, link: none))
   }
 
   [
     #for piece in pieces {
       if piece.kind == "plain" {
         [#piece.value]
-      } else {
+      } else if piece.link == none {
         text(fill: note-term-color(piece.item), weight: "bold")[#piece.value]
+      } else {
+        let styled = if word-link-underline {
+          underline(stroke: word-link-stroke, offset: 1.2pt)[
+            #text(fill: note-term-color(piece.item), weight: "bold")[#piece.value]
+          ]
+        } else {
+          text(fill: note-term-color(piece.item), weight: "bold")[#piece.value]
+        }
+        [#link(note-label(id, piece.link))[#styled]#word-label(id, piece.link)]
       }
     }
   ]
@@ -278,7 +347,12 @@
     marker
   }
   [
-    #render-highlighted-sentence(item.text, item.notes)
+    #render-highlighted-sentence(
+      item.text,
+      item.notes,
+      id: id,
+      links: word-links-enabled(paragraph-number),
+    )
     #linked-marker
     #source-label(id)
   ]
@@ -310,13 +384,15 @@
     gutter: 3pt,
     align: horizon,
     [#line(length: 100%, stroke: 1pt + rgb("#9A9A9A"))],
-    [#text(font: "Arial", size: 9pt, weight: "bold", style: "italic", fill: rgb("#888888"))[
-      #{
-        if start == end { pad-three(start) + "/" + pad-three(total) } else {
-          pad-three(start) + "-" + pad-three(end) + "/" + pad-three(total)
-        }
-      }
-    ]],
+    [#link(group-study-label(start))[
+        #text(font: "Arial", size: 9pt, weight: "bold", style: "italic", fill: rgb("#888888"))[
+          #{
+            if start == end { pad-three(start) + "/" + pad-three(total) } else {
+              pad-three(start) + "-" + pad-three(end) + "/" + pad-three(total)
+            }
+          }
+        ]
+      ]#group-src-label(start)],
   )
 ]
 
@@ -336,7 +412,7 @@
 }
 
 // ---------- Close-reading area ----------
-#let note-body(item, marker) = par(
+#let note-body(item, marker, anchor: none, target: none) = par(
   hanging-indent: note-hanging-indent,
   leading: note-line-leading,
   spacing: 0pt,
@@ -347,15 +423,21 @@
   #box(width: 0pt)[
     #move(dx: -left-marker-offset)[
       #box(width: left-marker-width)[
-        #text(
-          font: "Courier New",
-          size: 9pt,
-          weight: "bold",
-          fill: importance-color(item.level),
-        )[#marker]
+        #{
+          let label-text = text(
+            font: "Courier New",
+            size: 9pt,
+            weight: "bold",
+            fill: importance-color(item.level),
+          )[#marker]
+          if anchor == none { label-text } else { link(anchor)[#label-text] }
+        }
       ]
     ]
   ]
+  // 供原文区单词跳转的落点：标签必须"跟在内容后面"才能注册成位置，
+  // 所以钉在零宽序号框之后，落点正好是这一行的行首。
+  #if target != none { target }
   #show "|": c => box(
     fill: rgb("#8cf28c"),
     inset: (top: 1pt, bottom: 2pt, left: 0.2pt, right: 0.2pt),
@@ -376,13 +458,16 @@
   below: 5pt,
 )[
   #align(center)[
-    #text(font: "Courier New", size: 10pt, weight: "bold")[
-      #{
-        if start == end { "Paragraph: " + pad-three(start) + "/" + pad-three(total) } else {
-          "Paragraphs: " + pad-three(start) + "-" + pad-three(end) + "/" + pad-three(total)
+    #link(group-src-label(start))[
+      #text(font: "Courier New", size: 10pt, weight: "bold")[
+        #{
+          if start == end { "Paragraph: " + pad-three(start) + "/" + pad-three(total) } else {
+            "Paragraphs: " + pad-three(start) + "-" + pad-three(end) + "/" + pad-three(total)
+          }
         }
-      }
+      ]
     ]
+    #group-study-label(start)
   ]
 ]
 
@@ -414,27 +499,35 @@
     #set text(font: "Sitka Text", size: 10pt)
     #set par(leading: 0.7em, justify: true)
     #h(2em)
-    #render-highlighted-sentence(item.text, item.notes)
+    #render-highlighted-sentence(item.text, item.notes, links: false)
   ]
 ]
 
-#let render-study-note(item, marker) = block(
+#let render-study-note(item, marker, id, index, anchor: none) = block(
   width: 100%,
   above: 0pt,
   below: note-row-gap,
 )[
+  // anchor：本行序号 → 原文词的链接；target：供原文词跳回来的标签。
   // 序号已并入 note-body 的同一段落，以行内基线对齐；不再使用独立的 place 定位。
-  #note-body(item, marker)
+  #note-body(item, marker, anchor: anchor, target: note-label(id, index))
 ]
 
 #let render-study-sentence(item, paragraph-number, sentence-number, numbered-notes) = {
   let id = make-sentence-id(paragraph-number, sentence-number)
+  let links = word-links-enabled(paragraph-number)
+  let linkable = if links { linkable-note-hits(item.text, item.notes) } else { () }
   [
     #render-study-source(item, id)
     #for entry in numbered-notes {
       let note-item = entry.item
       let marker = note-item.kind + str(entry.number)
-      render-study-note(note-item, marker)
+      let anchor = if linkable.any(hit => hit.index == entry.index) {
+        word-label(id, entry.index)
+      } else {
+        none
+      }
+      render-study-note(note-item, marker, id, entry.index, anchor: anchor)
     }
   ]
 }
@@ -453,10 +546,10 @@
         for (sentence-index, item) in paragraph.sentences.enumerate() {
           if item.notes.len() > 0 {
             let numbered-notes = ()
-            for note-item in item.notes {
+            for (note-index, note-item) in item.notes.enumerate() {
               let next-number = counters.at(note-item.kind) + 1
               counters.insert(note-item.kind, next-number)
-              numbered-notes.push((item: note-item, number: next-number))
+              numbered-notes.push((item: note-item, number: next-number, index: note-index))
             }
             render-study-sentence(item, paragraph-number, sentence-index + 1, numbered-notes)
           }

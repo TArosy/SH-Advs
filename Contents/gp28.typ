@@ -38,8 +38,9 @@
         "W",
         "bet",
         pos: "n",
-        ipa: "赌注",
+        ipa: "/bet/",
         en: "A bet is a sum of money which you give to someone when you bet.",
+        zh: "赌注",
       )),
       story-sentence(
         "But I’m always ready to back my opinion on a matter of fowls, and I have a fiver on it that the bird I ate is country bred.”",

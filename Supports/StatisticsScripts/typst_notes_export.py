@@ -2,11 +2,11 @@
 """Export note() entries from a Typst reading project to an Excel workbook.
 
 Expected project layout:
-    project/\n      main.typ\n      Template.typ\n      Contents/gp01.typ ...
+    project/\n      import.typ\n      Template.typ\n      Contents/gp01.typ ...
 
 Run:
     python typst_notes_export.py
-    python typst_notes_export.py /path/to/main.typ -o notes.xlsx
+    python typst_notes_export.py /path/to/import.typ -o notes.xlsx
 
 Requires: openpyxl (python -m pip install openpyxl)
 
@@ -24,14 +24,10 @@ from dataclasses import dataclass
 from pathlib import Path
 from typing import Any
 
-try:
-    from openpyxl import Workbook, load_workbook
-    from openpyxl.styles import Alignment, Font, PatternFill
-    from openpyxl.utils import get_column_letter
-    from openpyxl.worksheet.table import Table, TableStyleInfo
-except ImportError:
-    print("Missing dependency: openpyxl\nInstall it with: python -m pip install openpyxl", file=sys.stderr)
-    raise SystemExit(1)
+from openpyxl import Workbook
+from openpyxl.styles import Alignment, Font, PatternFill
+from openpyxl.utils import get_column_letter
+from openpyxl.worksheet.table import Table, TableStyleInfo
 
 
 @dataclass
@@ -197,19 +193,19 @@ def call_name(value: Any, expected: str) -> dict[str, Any]:
     return value
 
 
-def parse_project(main_path: Path) -> list[dict[str, Any]]:
-    main_text = main_path.read_text(encoding="utf-8-sig")
-    main_tokens = tokenize(main_text)
+def parse_project(import_path: Path) -> list[dict[str, Any]]:
+    import_text = import_path.read_text(encoding="utf-8-sig")
+    import_tokens = tokenize(import_text)
     # Follow the article tuple order, not filesystem sorting or import order.
     names: list[str] = []
-    for i, tok in enumerate(main_tokens):
-        if tok.kind == "IDENT" and tok.value == "let" and i + 1 < len(main_tokens) and main_tokens[i+1].value == "article":
+    for i, tok in enumerate(import_tokens):
+        if tok.kind == "IDENT" and tok.value == "let" and i + 1 < len(import_tokens) and import_tokens[i+1].value == "article":
             j = i + 2
-            while j < len(main_tokens) and main_tokens[j].kind != "(": j += 1
+            while j < len(import_tokens) and import_tokens[j].kind != "(": j += 1
             j += 1
-            while j < len(main_tokens) and main_tokens[j].kind != ")":
-                if main_tokens[j].kind == "IDENT" and re.fullmatch(r"gp\d+", main_tokens[j].value):
-                    names.append(main_tokens[j].value)
+            while j < len(import_tokens) and import_tokens[j].kind != ")":
+                if import_tokens[j].kind == "IDENT" and re.fullmatch(r"gp\d+", import_tokens[j].value):
+                    names.append(import_tokens[j].value)
                 j += 1
             break
     if not names:
@@ -217,7 +213,7 @@ def parse_project(main_path: Path) -> list[dict[str, Any]]:
 
     groups = []
     for name in names:
-        gp_file = main_path.parent / "Contents" / f"{name}.typ"
+        gp_file = import_path.parent / "Contents" / f"{name}.typ"
         if not gp_file.exists():
             raise FileNotFoundError(f"Missing source file referenced by main.typ: {gp_file}")
         tree = find_gp_definition(tokenize(gp_file.read_text(encoding="utf-8-sig")), name)
@@ -313,15 +309,15 @@ def export(main_path: Path, output_path: Path) -> tuple[int, dict[str, int]]:
 
 def main() -> None:
     ap = argparse.ArgumentParser(description="Export Typst notes to an Excel workbook.")
-    ap.add_argument("main", nargs="?", default="main.typ", help="Path to main.typ (default: ./main.typ)")
-    ap.add_argument("-o", "--output", default="Typst_Notes_Export.xlsx", help="Output .xlsx path")
+    ap.add_argument("gpfile", nargs="?", default="import.typ", help="Path to import.typ (default: ./import.typ)")
+    ap.add_argument("-o", "--output", default="Typst_Notes_Export.xlsx", help="Output.xlsx path")
     args = ap.parse_args()
-    main_path = Path(args.main).expanduser().resolve()
+    import_path = Path(args.gpfile).expanduser().resolve()
     output_path = Path(args.output).expanduser().resolve()
-    if not main_path.is_file():
-        ap.error(f"main.typ not found: {main_path}")
+    if not import_path.is_file():
+        ap.error(f"import.typ not found: {import_path}")
     try:
-        total, counts = export(main_path, output_path)
+        total, counts = export(import_path, output_path)
     except Exception as exc:
         print(f"Export failed: {exc}", file=sys.stderr)
         raise SystemExit(2)
