@@ -1,14 +1,13 @@
 // ============================================================================
-// The Adventure of the Blue Carbuncle
+#import "Template.typ": *
+
 // ============================================================================
-#import "template.typ": *
-#import "import.typ": article
+#import "Advs07.typ": Advs07-title as article-title
+#import "Advs07.typ": Advs07-author as article-author
+#import "Advs07.typ": Advs07-article as article
 
-
-#let article-title = "The Adventure of the Blue Carbuncle"
-#let article-author = "Arthur Conan Doyle"
+// ============================================================================
 #show: reading-template.with(title: article-title)
-
 
 // ---------- Cover ----------
 #v(76mm)

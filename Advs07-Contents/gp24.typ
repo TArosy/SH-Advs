@@ -1,0 +1,192 @@
+#import "../Template.typ": *
+// Paragraphs: 094-098
+#let gp24 = {
+  story-group(
+    story-paragraph(
+      story-sentence(
+        "“Certainly, sir,” said Baker, who had risen and tucked his newly gained property under his arm.",
+        note("W", "rise", match: "risen", pos: "v", ipa: "/raɪz/", en: "If something rises, it moves upwards."),
+        note(
+          "W",
+          "tuck",
+          match: "tucked",
+          pos: "v",
+          ipa: "/tʌk/",
+          en: "If you tuck something somewhere, you put it there so that it is safe, comfortable, or neat.",
+          zh: "把…塞入;把…藏入",
+        ),
+      ),
+      story-sentence(
+        "“There are a few of us who frequent the Alpha Inn, near the Museum - we are to be found in the Museum itself during the day, you understand.",
+        note(
+          "W",
+          "frequent",
+          pos: "adj/v",
+          cpos: "v",
+          ipa: "/'friːkwənt/",
+          en: "If something is frequent, it happens often. | If someone frequents a particular place, they regularly go there.",
+        ),
+        note(
+          "W",
+          "inn",
+          match: "Inn",
+          pos: "n",
+          ipa: "/ɪn/",
+          en: "An inn is a small hotel or pub, usually an old one.",
+          zh: "小旅馆;小客栈;小酒馆",
+        ),
+      ),
+      story-sentence(
+        "This year our good host, Windigate by name, instituted a goose club, by which, on consideration of some few pence every week, we were each to receive a bird at Christmas.",
+        note(
+          "W",
+          "host",
+          pos: "n",
+          ipa: "/hoʊst/",
+          en: "The host at a party is the person who has invited the guests and provides the food, drink, or entertainment.",
+        ),
+        note(
+          "IW",
+          "institute",
+          match: "instituted",
+          pos: "n/v",
+          cpos: "v",
+          ipa: "/'ɪnstɪtuːt/",
+          en: "An institute is an organization set up to do a particular type of work, especially research or teaching. You can also use institute to refer to the building the organization occupies. | If you institute a system, rule, or course of action, you start it.",
+        ),
+        note("P", "by which", zh: "通过这个组织 / 借助这个活动"),
+        note("P", "on consideration of", zh: "以交付…… 作为条件；付（钱）"),
+        note(
+          "W",
+          "penny",
+          match: "pence",
+          pos: "n",
+          ipa: "/'peni/",
+          en: "In Britain, a penny is one hundredth of a pound, or a coin worth this amount of money. | penny-pence",
+        ),
+      ),
+      story-sentence(
+        "My pence were duly paid, and the rest is familiar to you.",
+        note(
+          "W",
+          "duly",
+          pos: "adv",
+          ipa: "/'duːli/",
+          en: "If you say that something duly happened or was done, you mean that it was expected to happen or was requested, and it did happen or it was done.",
+          zh: "正如预期地;正如要求地",
+        ),
+        note(
+          "W",
+          "familiar",
+          pos: "adj",
+          ipa: "/fə'mɪliər/",
+          en: "If someone or something is familiar to you, you recognize them or know them well.",
+        ),
+      ),
+      story-sentence(
+        "I am much indebted to you, sir, for a Scotch bonnet is fitted neither to my years nor my gravity.”",
+        note(
+          "W",
+          "indebted",
+          pos: "adj",
+          ipa: "/ɪn'detɪd/",
+          en: "If you say that you are indebted to someone for something, you mean that you are very grateful to them for something.",
+          zh: "感激的;感恩的",
+        ),
+        note("IC", "be fitted to", match: "is fitted", zh: "适合，匹配"),
+        note(
+          "IW",
+          "gravity",
+          pos: "n",
+          ipa: "/'ɡrævəti/",
+          en: "The gravity of someone's behaviour or speech is the extremely serious way in which they behave or speak.",
+          zh: "（言谈举止的）庄重，严肃",
+        ),
+      ),
+      story-sentence(
+        "With a comical pomposity of manner he bowed solemnly to both of us and strode off upon his way.",
+        note(
+          "W",
+          "comical",
+          pos: "adj",
+          ipa: "/'kɑːmɪkl/",
+          en: "If you describe something as comical, you mean that it makes you want to laugh because it seems funny or silly.",
+        ),
+        note(
+          "W",
+          "pomposity",
+          pos: "n",
+          ipa: "/pɑːm'pɑːsəti/",
+          en: "Pomposity means speaking or behaving in a very serious manner which shows that you think you are more important than you really are.",
+          zh: "自负；自命不凡 ",
+        ),
+        note(
+          "W",
+          "bow",
+          match: "bowed",
+          pos: "v",
+          ipa: "/baʊ/",
+          en: "When you bow to someone, you briefly bend your body towards them as a formal way of greeting them or showing respect.",
+          zh: "鞠躬，欠身（打招呼或表示恭敬）",
+        ),
+        note(
+          "W",
+          "solemnly",
+          pos: "adv",
+          ipa: "/'sɑːləmli/",
+          en: "Someone or something that is solemn is very serious rather than cheerful or humorous.",
+          zh: "严肃的;庄严的",
+        ),
+        note(
+          "W",
+          "stride",
+          match: "strode",
+          pos: "v",
+          ipa: "/straɪd/",
+          en: "If you stride somewhere, you walk there with quick, long steps.",
+          zh: "大步走;阔步行走",
+        ),
+        note("P", "stride off", match: "strode off", zh: "大步走开，阔步离去"),
+      ),
+    ),
+    story-paragraph(
+      story-sentence("“So much for Mr. Henry Baker,” said Holmes when he had closed the door behind him."),
+      story-sentence(
+        "“It is quite certain that he knows nothing whatever about the matter.",
+        note(
+          "W",
+          "whatever",
+          pos: "conj",
+          ipa: "/wət'evər/",
+          en: "You use whatever to refer to anything or everything of a particular type.",
+          zh: "任何…的事物;凡是…的东西",
+        ),
+        note(
+          "IC",
+          "nothing whatever",
+          zh: "无论什么都不，完全什么都没有（whatever 用来加强否定语气）",
+        ),
+      ),
+      story-sentence("Are you hungry, Watson?”"),
+    ),
+    story-paragraph(
+      story-sentence("“Not particularly.”"),
+    ),
+    story-paragraph(
+      story-sentence(
+        "“Then I suggest that we turn our dinner into a supper and follow up this clue while it is still hot.”",
+        note(
+          "W",
+          "supper",
+          pos: "n",
+          ipa: "/'sʌpər/",
+          en: "Supper is a simple meal eaten just before you go to bed at night.",
+          zh: "夜宵;宵夜",
+        ),
+      ),
+    ),
+    story-paragraph(
+      story-sentence("“By all means.”", note("IC", "By all means", zh: "口语表达，表示欣然同意，没问题、尽管这样做。")),
+    ),
+  )
+}
