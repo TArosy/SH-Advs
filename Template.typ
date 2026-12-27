@@ -2,6 +2,7 @@
 // Template.typ
 // Reusable English close-reading template for Typst.
 // ========================================================================
+#let paper-setting = "a4"
 
 // ---------- Global visual configuration ----------
 #let color-importance-I = rgb("#D83A32")
@@ -58,7 +59,7 @@
 
 #let reading-template(body, title: "Reading Notes") = {
   set page(
-    paper: "a4",
+    paper: paper-setting,
     margin: (top: 25mm, bottom: 25mm, left: 19mm, right: 19mm),
     header: reading-header(title),
     header-ascent: 25pt,
@@ -387,8 +388,8 @@
     [#link(group-study-label(start))[
         #text(font: "Arial", size: 9pt, weight: "bold", style: "italic", fill: rgb("#888888"))[
           #{
-            if start == end { pad-three(start) + "/" + pad-three(total) } else {
-              pad-three(start) + "-" + pad-three(end) + "/" + pad-three(total)
+            if start == end { pad-three(start) + " / " + pad-three(total) } else {
+              pad-three(start) + "-" + pad-three(end) + " / " + pad-three(total)
             }
           }
         ]

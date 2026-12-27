@@ -65,14 +65,6 @@
       story-sentence(
         "Our visitor staggered to his feet and clutched the mantelpiece with his right hand.",
         note(
-          "W",
-          "stagger",
-          match: "staggered",
-          pos: "v",
-          ipa: "/'stæɡər/",
-          en: "If you stagger, you walk very unsteadily, for example because you are ill or drunk.",
-        ),
-        note(
           "IC",
           "stagger to feet",
           match: "staggered to his feet",

@@ -1,18 +1,26 @@
 // ============================================================================
 #import "Template.typ": *
 
+
 // ============================================================================
-#import "Advs07.typ": Advs07-title as article-title
-#import "Advs07.typ": Advs07-author as article-author
-#import "Advs07.typ": Advs07-article as article
+#import "Advs02-Main/Advs02.typ": Advs02-title as article-title
+#import "Advs02-Main/Advs02.typ": Advs02-author as article-author
+#import "Advs02-Main/Advs02.typ": Advs02-article as article
+
+// ============================================================================
+// #import "Advs07-Main/Advs07.typ": Advs07-title as article-title
+// #import "Advs07-Main/Advs07.typ": Advs07-author as article-author
+// #import "Advs07-Main/Advs07.typ": Advs07-article as article
+
 
 // ============================================================================
 #show: reading-template.with(title: article-title)
 
 // ---------- Cover ----------
-#v(76mm)
+// For A4: 96mm, 20pt and 17pt; A5: 56mm, 17pt and 15pt
+#v(96mm)
 #align(center)[
-  #text(font: ("Noto Sans SC", "Arial"), size: 20pt, weight: "bold")[
+  #text(font: ("Noto Sans SC", "Arial"), size: 17pt, weight: "bold")[
     #article-title
   ]
   #v(4pt)

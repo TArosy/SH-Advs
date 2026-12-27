@@ -72,7 +72,7 @@
           pos: "v",
           ipa: "/rest/",
           en: "If you rest something somewhere, you put it there so that its weight is supported.",
-          zh: "rest upon him: (怀疑)落到他头上",
+          zh: " | rest upon him: (怀疑)落到他头上",
         ),
         note(
           "W",

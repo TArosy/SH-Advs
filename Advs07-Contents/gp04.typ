@@ -92,7 +92,7 @@
           "W",
           "stagger",
           pos: "v/n",
-          cpos: "v",
+          cpos: "n",
           ipa: "/'stæɡər/",
           en: "If you stagger, you walk very unsteadily, for example because you are ill or drunk. | an unsteady movement of someone who is having difficulty in walking.",
         ),

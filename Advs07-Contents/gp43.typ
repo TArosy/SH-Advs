@@ -27,7 +27,7 @@
       story-sentence("My sister thinks that I am going mad.", note(
         "IW",
         "mad",
-        pos: "n",
+        pos: "adj",
         ipa: "/mæd/",
         en: "Someone who is mad has a mind that does not work in a normal way, with the result that their behaviour is very strange.",
       )),
