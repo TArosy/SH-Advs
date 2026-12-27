@@ -53,7 +53,7 @@
           "C",
           "do not care to do",
           match: "did not care to",
-          zh: "不想、不愿意做（比 do not want 更委婉书面）",
+          zh: "不想、不愿意做(比 do not want 更委婉书面)",
         ),
         note(
           "W",

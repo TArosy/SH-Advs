@@ -68,12 +68,12 @@
           pos: "n",
           ipa: "/brɪm/",
           en: "The brim of a hat is the wide part that sticks outwards at the bottom.",
-          zh: "（帽）檐",
+          zh: "(帽)檐",
         ),
         note(
           "P",
           "hat-securer",
-          zh: "固定帽子用的构件（这里指用来拴松紧带、防止帽子被风吹掉的配件）",
+          zh: "固定帽子用的构件(这里指用来拴松紧带、防止帽子被风吹掉的配件)",
         ),
         note(
           "W",
@@ -150,7 +150,7 @@
         pos: "adv",
         ipa: "/preɪ/",
         en: "Pray was used to add politeness to a command.",
-        zh: "（用于礼貌地提出要求）请",
+        zh: "(用于礼貌地提出要求)请",
       )),
     ),
   )

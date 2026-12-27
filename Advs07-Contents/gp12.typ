@@ -17,7 +17,7 @@
         note(
           "I",
           "peace-offering",
-          zh: "和解礼、赔礼、示好的礼物。源自宗教。结构：peace（和平、和解）+ offering（供奉、献礼）",
+          zh: "和解礼、赔礼、示好的礼物。源自宗教。结构：peace(和平、和解)+ offering(供奉、献礼)",
         ),
       ),
     ),
@@ -44,7 +44,7 @@
           pos: "v",
           ipa: "/ˈɡʌtər/",
           en: "If a flame gutters, it burns weakly and unsteadily.",
-          zh: "（火焰）忽明忽暗，摇曳不定",
+          zh: "(火焰)忽明忽暗，摇曳不定",
         ),
       ),
       story-sentence(

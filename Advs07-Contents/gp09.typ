@@ -37,7 +37,7 @@
           pos: "adj",
           ipa: "/'ɡrɪzld/",
           en: "A grizzled person or a person with grizzled hair has hair that is grey or partly grey.",
-          zh: "（头发）灰白的，花白的",
+          zh: "(头发)灰白的，花白的",
         ),
         note(
           "W",
@@ -46,7 +46,7 @@
           pos: "v",
           ipa: "/ə'nɔɪnt/",
           en: "To anoint someone means to put oil or water on a part of their body",
-          zh: "涂油（或水）于（人体）",
+          zh: "涂油(或水)于(人体)",
         ),
         note(
           "W",
@@ -67,7 +67,7 @@
           cpos: "adj",
           ipa: "/'pætnt/",
           en: "A patent is an official right to be the only person or company allowed to make or sell a new product for a certain period of time. | You use patent to describe something, especially something bad, in order to indicate in an emphatic way that you think its nature or existence is clear and obvious.",
-          zh: "专利权 |（尤指坏事物）明显的，显而易见的",
+          zh: "专利权 |(尤指坏事物)明显的，显而易见的",
         ),
         note(
           "IW",
@@ -150,7 +150,7 @@
           pos: "n",
           ipa: "/bænd/",
           en: "band is a flat, narrow strip of cloth which you wear round your head or wrists, or which forms part of a piece of clothing.",
-          zh: "（佩戴用或衣物上的）带，箍",
+          zh: "(佩戴用或衣物上的)带，箍",
         ),
         note(
           "KW",

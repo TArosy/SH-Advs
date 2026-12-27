@@ -25,7 +25,10 @@
     ),
     story-paragraph(
       story-sentence(
-        "“Here is my lens. You know my methods. What can you gather yourself as to the individuality of the man who has worn this article?”",
+        "“Here is my lens. You know my methods.",
+      ),
+      story-sentence(
+        "What can you gather yourself as to the individuality of the man who has worn this article?”",
         note(
           "W",
           "gather",
@@ -39,11 +42,6 @@
           pos: "n",
           ipa: "/ˌɪndɪˌvɪdʒu'æləti/",
           en: "The individuality of a person or thing consists of the qualities that make them different from other people or things.",
-        ),
-        note(
-          "IC",
-          "as to",
-          zh: "关于，至于",
         ),
         note(
           "IW",

@@ -55,7 +55,7 @@
         note(
           "I",
           "a strong balance of probability",
-          zh: "（福尔摩斯原著常用表达）大概率成立、可能性占上风",
+          zh: "(福尔摩斯原著常用表达)大概率成立、可能性占上风",
         ),
       ),
       story-sentence(
@@ -106,7 +106,7 @@
           cpos: "n",
           ipa: "/'mɔːrəl/",
           en: "Morals are principles and beliefs concerning right and wrong behaviour.",
-          zh: "道德（规范）;品德;品行",
+          zh: "道德(规范);品德;品行",
         ),
         note(
           "W",
@@ -137,7 +137,7 @@
           "IC",
           "at work (upon sb)",
           match: "at work upon him",
-          zh: "在（某人）身上起作用、持续作祟",
+          zh: "在(某人)身上起作用、持续作祟",
         ),
       ),
       story-sentence("This may account also for the obvious fact that his wife has ceased to love him.”", note(

@@ -12,7 +12,7 @@
           ipa: "/'bɪtər/",
           en: "Bitter weather, or a bitter wind, is extremely cold.",
         ),
-        note("W", "ulster", match: "ulsters", zh: "阿尔斯特大衣（一种宽松的长外套）"),
+        note("W", "ulster", match: "ulsters", zh: "阿尔斯特大衣(一种宽松的长外套)"),
         note(
           "W",
           "wrap",
@@ -130,9 +130,9 @@
       story-sentence(
         "In a quarter of an hour we were in Bloomsbury at the Alpha Inn, which is a small public-house at the corner of one of the streets which runs down into Holborn.",
         note("IP", "a quarter of an hour", zh: "一刻钟(15分钟)"),
-        note("P", "public-house", zh: "（英式）酒馆，小酒吧，常简写为 pub"),
+        note("P", "public-house", zh: "(英式)酒馆，小酒吧，常简写为 pub"),
         note("IC", "at the corner of", zh: "在……的拐角"),
-        note("C", "run down into", match: "runs down into", zh: "延伸通向（街道一路往下通往某处）"),
+        note("C", "run down into", match: "runs down into", zh: "延伸通向(街道一路往下通往某处)"),
       ),
       story-sentence(
         "Holmes pushed open the door of the private bar and ordered two glasses of beer from the ruddy-faced, white-aproned landlord.",

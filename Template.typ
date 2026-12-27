@@ -2,7 +2,7 @@
 // Template.typ
 // Reusable English close-reading template for Typst.
 // ========================================================================
-#let paper-setting = "a4"
+#let paper-setting = "a5"
 
 // ---------- Global visual configuration ----------
 #let color-importance-I = rgb("#D83A32")
@@ -30,10 +30,10 @@
 #let left-marker-width = 4em
 
 // ---------- 词级双向链接 ----------
-// 试点范围：只给 P001-P010（gp01-gp03）生成链接；铺全篇时把 word-link-range 改成 none。
+// 试点范围：只给 P001-P010(gp01-gp03)生成链接；铺全篇时把 word-link-range 改成 none。
 // word-link-range 是闭区间 (起段号, 止段号)。
 #let word-link-range = none
-// 被链接的词是否加虚线下划线（唯一提示"可点"的视觉手段，PDF 里没有悬停效果）。
+// 被链接的词是否加虚线下划线(唯一提示"可点"的视觉手段，PDF 里没有悬停效果)。
 #let word-link-underline = false
 #let word-link-stroke = (paint: rgb("#B3B3B3"), thickness: 0.45pt, dash: "dotted")
 
@@ -231,8 +231,8 @@
   hits
 }
 
-// 判断哪些 note 真正占据了它自己那段文字（既不是被更短的重叠命中挤掉，
-// 也没有被别的命中从内部切开）。只有这些 note 才允许生成双向链接：否则
+// 判断哪些 note 真正占据了它自己那段文字(既不是被更短的重叠命中挤掉，
+// 也没有被别的命中从内部切开)。只有这些 note 才允许生成双向链接：否则
 // 原文区会出现"有链接但标签不存在"或标签重复，Typst 会直接报错。
 #let linkable-note-hits(sentence-text, notes) = {
   let raw = ()

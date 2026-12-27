@@ -6,7 +6,7 @@
       story-sentence(
         "The small boy brought round a small thin volume and a great greasy-backed one, laying them out together beneath the hanging lamp.",
         note("W", "volume", pos: "n", ipa: "/'vɑːljəm/", en: "A volume is a book."),
-        note("KP", "greasy-backed", zh: "封皮沾着油污的（back 指书脊 / 封皮）"),
+        note("KP", "greasy-backed", zh: "封皮沾着油污的(back 指书脊 / 封皮)"),
         note(
           "KW",
           "greasy",
@@ -106,7 +106,7 @@
         pos: "n",
         ipa: "/'entri/",
         en: "An entry in a diary, account book, computer file, or reference book is a short piece of writing in it.",
-        zh: "（账簿的）账目；（日记或计算机文件的）事项;（参考书的）条目",
+        zh: "(账簿的)账目；(日记或计算机文件的)事项;(参考书的)条目",
       )),
     ),
     story-paragraph(

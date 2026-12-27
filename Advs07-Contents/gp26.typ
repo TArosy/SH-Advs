@@ -135,7 +135,7 @@
           ipa: "/'wɪskər/",
           en: "You can refer to the hair on a man's face, especially on the sides of his face, as his whiskers.",
         ),
-        note("P", "side-whiskers", zh: "颊须、腮边胡须（不是全幅大胡子）"),
+        note("P", "side-whiskers", zh: "颊须、腮边胡须(不是全幅大胡子)"),
         note(
           "W",
           "shutter",

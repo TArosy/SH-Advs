@@ -58,7 +58,7 @@
           pos: "n",
           ipa: "/ˈpʌti/",
           en: "Putty is a stiff paste used to fix sheets of glass into window frames.",
-          zh: "（嵌装玻璃用的）油灰",
+          zh: "(嵌装玻璃用的)油灰",
         ),
       ),
     ),
@@ -103,7 +103,7 @@
         pos: "adv",
         ipa: "/prɪˈsaɪsli/",
         en: "You can use precisely to emphasize that a reason or fact is the only important one there is, or that it is obvious.",
-        zh: "正好，恰恰，确实地（表示强调）",
+        zh: "正好，恰恰，确实地(表示强调)",
       )),
       story-sentence(
         "I ought to know its size and shape, seeing that I have read the advertisement about it in The Times every day lately.",

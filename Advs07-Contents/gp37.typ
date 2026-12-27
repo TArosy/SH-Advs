@@ -5,7 +5,7 @@
     story-paragraph(
       story-sentence(
         "“The game’s up, Ryder,” said Holmes quietly.",
-        note("IC", "The game’s up", zh: "固定习语，事情败露、诡计玩完、一切都结束了（指阴谋被戳穿）"),
+        note("IC", "The game’s up", zh: "固定习语，事情败露、诡计玩完、一切都结束了(指阴谋被戳穿)"),
         note(
           "W",
           "quiet",
@@ -56,7 +56,7 @@
           pos: "n",
           ipa: "/'brændi/",
           en: "Brandy is a strong alcoholic drink. It is often drunk after a meal.",
-          zh: "白兰地（一种烈性酒，常在饭后饮用）",
+          zh: "白兰地(一种烈性酒，常在饭后饮用)",
         ),
       ),
       story-sentence("So! Now he looks a little more human."),

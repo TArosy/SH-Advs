@@ -55,7 +55,7 @@
       )),
       story-sentence(
         "But I’ll have a sovereign on with you, just to teach you not to be obstinate.”",
-        note("KW", "sovereign", zh: "（旧时英国）一英镑金币"),
+        note("KW", "sovereign", zh: "(旧时英国)一英镑金币"),
         note(
           "W",
           "obstinate",

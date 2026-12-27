@@ -111,7 +111,7 @@
         pos: "n",
         ipa: "/'bæskɪt/",
         en: "A basket is a stiff container that is used for carrying or storing objects. Baskets are made from thin strips of materials such as straw, plastic, or wire woven together.",
-        zh: "篮子；篓子；筐子 | basket‑chair: 藤编椅、藤椅（用藤条编织的椅子）",
+        zh: "篮子；篓子；筐子 | basket‑chair: 藤编椅、藤椅(用藤条编织的椅子)",
       )),
       story-sentence("I will just put on my slippers before we settle this little matter of yours.", note(
         "W",
@@ -123,7 +123,7 @@
       )),
       story-sentence(
         "Now, then! You want to know what became of those geese?”",
-        note("IC", "Now, then", zh: "口语，好了、来吧（用来引出话题）"),
+        note("IC", "Now, then", zh: "口语，好了、来吧(用来引出话题)"),
         note(
           "IC",
           "what became of",

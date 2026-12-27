@@ -80,7 +80,7 @@
           "IC",
           "bring sth round",
           match: "brought round",
-          zh: "送来、带过来（到某人这里）. | round 本义是 “绕一圈、到另一处”；_bring sth round_ 侧重：把东西从别处送到说话人的住处 / 所在地方，多用于英式英语，常指顺路拿到家里来。",
+          zh: "送来、带过来(到某人这里). | round 本义是 “绕一圈、到另一处”；_bring sth round_ 侧重：把东西从别处送到说话人的住处 / 所在地方，多用于英式英语，常指顺路拿到家里来。",
         ),
       ),
       story-sentence(

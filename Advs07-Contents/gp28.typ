@@ -14,7 +14,7 @@
       story-sentence("When I pay good money for a good article there should be an end of the business;"),
       story-sentence(
         "but it’s ‘Where are the geese?’ and ‘Who did you sell the geese to?’ and ‘What will you take for the geese?’",
-        note("IC", "What will you take for", zh: "（商贩常用）你要价多少、卖这件东西要多少钱"),
+        note("IC", "What will you take for", zh: "(商贩常用)你要价多少、卖这件东西要多少钱"),
       ),
       story-sentence(
         "One would think they were the only geese in the world, to hear the fuss that is made over them.”",

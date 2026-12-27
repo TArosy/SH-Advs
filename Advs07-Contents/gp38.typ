@@ -30,7 +30,7 @@
           en: "If you acquire something, you buy or obtain it for yourself, or someone gives it to you.",
         ),
         note("IC", "too much for you", zh: "令你难以抗拒、扛不住"),
-        note("IC", "as it has been for better men before you", zh: "在你之前，许多品行更好的人也一样（没能顶住诱惑）"),
+        note("IC", "as it has been for better men before you", zh: "在你之前，许多品行更好的人也一样(没能顶住诱惑)"),
         note(
           "W",
           "scrupulous",

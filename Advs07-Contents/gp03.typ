@@ -29,7 +29,7 @@
           match: "jostling",
           ipa: "/'dʒɑːsl/",
           en: "If people jostle you, they bump against you or push you in a way that annoys you, usually because you are in a crowd and they are trying to get past you.",
-          zh: "（在人群中）挤，推，推搡",
+          zh: "(在人群中)挤，推，推搡",
         ),
       ),
       story-sentence(

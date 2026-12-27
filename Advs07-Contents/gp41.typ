@@ -18,7 +18,7 @@
         pos: "adv",
         ipa: "/'jɑːndər/",
         en: "Yonder is an old-fashioned or dialect word for 'over there'.",
-        zh: "（over there的过时或方言用语）那里，那边",
+        zh: "(over there的过时或方言用语)那里，那边",
       )),
       story-sentence(
         "There’s twenty-six of them, which makes one for you, and one for us, and two dozen for the market.’",
@@ -45,7 +45,7 @@
         cpos: "adj",
         ipa: "/ɪk'spres/",
         en: "If you refer to an express intention or purpose, you are emphasizing that it is a deliberate and specific one that you have before you do something.",
-        zh: "（目的或意图）明确的，特别的",
+        zh: "(目的或意图)明确的，特别的",
       )),
     ),
     story-paragraph(

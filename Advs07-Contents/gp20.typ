@@ -5,7 +5,7 @@
     story-paragraph(
       story-sentence(
         "I had been delayed at a case, and it was a little after half-past six when I found myself in Baker Street once more.",
-        note("IC", "find myself in", match: "found myself in", zh: "不知不觉来到; 抵达某处（文学表达，不是刻意去找）"),
+        note("IC", "find myself in", match: "found myself in", zh: "不知不觉来到; 抵达某处(文学表达，不是刻意去找)"),
       ),
       story-sentence(
         "As I approached the house I saw a tall man in a Scotch bonnet with a coat which was buttoned up to his chin waiting outside in the bright semicircle which was thrown from the fanlight.",
@@ -76,7 +76,7 @@
           pos: "v",
           ipa: "/ə'suːm/",
           en: "f you assume a particular expression or way of behaving, you start to look or behave in this way.",
-          zh: "表现出（某种表情）；装出，做出（某种样子）",
+          zh: "表现出(某种表情)；装出，做出(某种样子)",
         ),
       ),
       story-sentence("“Pray take this chair by the fire, Mr. Baker."),

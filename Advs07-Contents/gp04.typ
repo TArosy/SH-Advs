@@ -86,7 +86,7 @@
           pos: "adj",
           ipa: "/'tɔlɪʃ/",
           en: "somewhat tall.",
-          zh: "tall（高）+ -ish 后缀 → 略带一点……，有点……（程度偏弱）",
+          zh: "tall(高)+ -ish 后缀 → 略带一点……，有点……(程度偏弱)",
         ),
         note(
           "W",

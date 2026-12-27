@@ -9,7 +9,7 @@
           "IC",
           "fly open",
           match: "flew open",
-          zh: "fly-v,open-adj; 短语动词:（门、窗等）猛地弹开、一下子敞开，强调动作迅速、突然，带冲击力",
+          zh: "fly-v,open-adj; 短语动词:(门、窗等)猛地弹开、一下子敞开，强调动作迅速、突然，带冲击力",
         ),
         note(
           "W",
@@ -82,7 +82,7 @@
         "crop",
         pos: "n",
         ipa: "/krɑːp/",
-        zh: "（鸟、家禽的）嗉囊: 禽类食道前端一个囊状器官，用来暂时储存、软化食物。 | 庄稼；收成",
+        zh: "(鸟、家禽的)嗉囊: 禽类食道前端一个囊状器官，用来暂时储存、软化食物。 | 庄稼；收成",
       )),
       story-sentence(
         "He held out his hand and displayed upon the centre of the palm a brilliantly scintillating blue stone, rather smaller than a bean in size, but of such purity and radiance that it twinkled like an electric point in the dark hollow of his hand.",

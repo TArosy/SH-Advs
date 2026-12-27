@@ -133,7 +133,7 @@
         note(
           "IC",
           "all the same",
-          zh: "尽管如此、照样、本来还是（表转折，强调事实不变）",
+          zh: "尽管如此、照样、本来还是(表转折，强调事实不变)",
           en: "It was hard, but I enjoyed it all the same.",
         ),
         note(
@@ -164,7 +164,7 @@
         note(
           "IC",
           "for all I care",
-          zh: "固定习语，我才不管、与我无关（带不耐烦、无所谓的语气）",
+          zh: "固定习语，我才不管、与我无关(带不耐烦、无所谓的语气)",
         ),
       ),
       story-sentence("I’ve had enough of it."),

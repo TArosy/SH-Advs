@@ -13,11 +13,6 @@
         ),
         note("IW", "intention", pos: "n", ipa: "/ɪn'tenʃn/", en: "An idea or plan of what you are going to do."),
         note(
-          "KI",
-          "the compliments of the season",
-          zh: "直译时令的祝福，既佳节问候含义。老式，正式书面用语，现在基本不用了。",
-        ),
-        note(
           "W",
           "compliment",
           pos: "n/v",
@@ -33,6 +28,11 @@
           ipa: "/'siːzn/",
           en: "The seasons are the main periods into which a year can be divided and which each have their own typical weather conditions. | You can use season to refer to the period during each year when a particular activity or event takes place.",
         ),
+        note(
+          "KI",
+          "the compliments of the season",
+          zh: "直译时令的祝福，既佳节问候含义。老式，正式书面用语，现在基本不用了。",
+        ),
       ),
       story-sentence(
         "He was lounging upon the sofa in a purple dressing-gown, a pipe-rack within his reach upon the right, and a pile of crumpled morning papers, evidently newly studied, near at hand.",
@@ -45,6 +45,8 @@
           ipa: "/laʊndʒ/",
           en: "In a house, a lounge is a room where people sit and relax. | If you lounge somewhere, you sit or lie there in a relaxed or lazy way.",
         ),
+        note("KP", "dressing-gown", zh: "晨衣、家居长袍(偏英式；美式常叫 bathrobe)，一般居家穿，不是睡衣。"),
+        note("KP", "pipe-rack", zh: "此处指烟斗架。| pipe 有烟斗含义，rack 置物架。"),
         note(
           "IP",
           "a pile of",
@@ -52,14 +54,13 @@
         ),
         note(
           "KW",
-          "crumpled",
-          pos: "adj",
+          "crumple",
+          match: "crumpled",
+          pos: "v",
           ipa: "/'krʌmpl/",
           en: "If you crumple something such as paper or cloth, or if it crumples, it is squashed and becomes full of untidy creases and folds. | If someone crumples, they collapse, for example when they have received a shock.",
-          zh: "皱巴巴的",
+          zh: "压皱;(使)变皱;(使)起皱 | (因受到惊吓等)瘫倒 | crumpled: 皱巴巴的",
         ),
-        note("KP", "dressing-gown", zh: "晨衣、家居长袍（偏英式；美式常叫 bathrobe），一般居家穿，不是睡衣。"),
-        note("KP", "pipe-rack", zh: "此处指烟斗架。Pipe 有烟斗含义，rack 置物架。"),
       ),
       story-sentence(
         "Beside the couch was a wooden chair, and on the angle of the back hung a very seedy and disreputable hard-felt hat, much the worse for wear, and cracked in several places.",

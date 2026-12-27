@@ -75,7 +75,7 @@
         pos: "n",
         ipa: "",
         en: "The morrow means the next day or tomorrow.",
-        zh: "（老式拼法）to‑morrow = tomorrow",
+        zh: "(老式拼法)to‑morrow = tomorrow",
       )),
     ),
     story-paragraph(
@@ -85,7 +85,7 @@
       story-sentence("“Well, there are some on the stall with the gas-flare.”", note(
         "KP",
         "gas-flare",
-        zh: "煤气照明灯（早年市场的煤气灯，flare 指灯光）",
+        zh: "煤气照明灯(早年市场的煤气灯，flare 指灯光)",
       )),
     ),
     story-paragraph(
@@ -161,7 +161,7 @@
       story-sentence("“Oh, it is a matter of no importance;"),
       story-sentence(
         "but I don’t know why you should be so warm over such a trifle.”",
-        note("IC", "warm over sth", match: "warm over", zh: "为…… 激动、情绪激烈（不是 “温暖”）"),
+        note("IC", "warm over sth", match: "warm over", zh: "为…… 激动、情绪激烈(不是 “温暖”)"),
         note(
           "W",
           "trifle",

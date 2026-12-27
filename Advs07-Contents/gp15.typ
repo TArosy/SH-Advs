@@ -48,7 +48,7 @@
         note(
           "IC",
           "part with",
-          zh: "割舍、拿出（财物等）",
+          zh: "割舍、拿出(财物等)",
         ),
         note(
           "IC",
@@ -139,7 +139,7 @@
           "KW",
           "Assizes",
           pos: "n",
-          zh: "（旧时英国）巡回刑事法庭，定期到各郡开庭审理重案。",
+          zh: "(旧时英国)巡回刑事法庭，定期到各郡开庭审理重案。",
         ),
       ),
       story-sentence("I have some account of the matter here, I believe.”", note(

@@ -28,7 +28,7 @@
           "KP",
           "be brought up",
           match: "was brought up",
-          zh: "法律旧式用语：被提审、被带上法庭（不是普通 “带上来”）。",
+          zh: "法律旧式用语：被提审、被带上法庭(不是普通 “带上来”)。",
         ),
         note(
           "IW",
@@ -42,7 +42,7 @@
           "the 22nd inst.",
           match: "the 22nd inst",
           en: "the 22nd of the present month",
-          zh: "（旧式报刊 / 公文缩写）. prox. (proximo 下月)、ult.(ultimo 上月)，现在基本不用。",
+          zh: "(旧式报刊 / 公文缩写). prox. (proximo 下月)、ult.(ultimo 上月)，现在基本不用。",
         ),
       ),
       story-sentence(
@@ -72,7 +72,7 @@
           "P",
           "show sb up",
           match: "shown Horner up",
-          zh: "领某人上去（上楼）；不是 “使某人难堪” 那个习语",
+          zh: "领某人上去(上楼)；不是 “使某人难堪” 那个习语",
         ),
         note(
           "W",
@@ -115,7 +115,7 @@
       )),
       story-sentence(
         "On returning, he found that Horner had disappeared, that the bureau had been forced open, and that the small morocco casket in which, as it afterwards transpired, the Countess was accustomed to keep her jewel, was lying empty upon the dressing-table.",
-        note("IC", "on returning", match: "On returning", zh: "on + doing: 一…… 就，在（他）回来的时候。"),
+        note("IC", "on returning", match: "On returning", zh: "on + doing: 一…… 就，在(他)回来的时候。"),
         note("W", "bureau", pos: "n", ipa: "/ˈbjʊroʊ/", en: "A bureau is a chest of drawers.", zh: "五斗橱；衣柜"),
         note("IW", "afterwards", pos: "adv", ipa: "/ˈæftərwərdz/", en: "At a later or future time."),
         note(
@@ -125,7 +125,7 @@
           pos: "v",
           ipa: "/træn'spaɪə/",
           en: "When it transpires that something is the case, people discover that it is the case.",
-          zh: "（旧书面 / 法律）事后得知、真相逐渐显露",
+          zh: "(旧书面 / 法律)事后得知、真相逐渐显露",
         ),
         note("KW", "morocco", zh: "摩洛哥山羊皮，质地细腻"),
         note(

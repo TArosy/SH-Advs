@@ -9,7 +9,7 @@
       story-sentence("“Or rather, I fancy, of that goose.", note(
         "IC",
         "Or rather",
-        zh: "确切地说、倒不如说（纠正 / 细化刚才说的话）",
+        zh: "确切地说、倒不如说(纠正 / 细化刚才说的话)",
       )),
       story-sentence(
         "It was one bird, I imagine in which you were interested—white, with a black bar across the tail.”",

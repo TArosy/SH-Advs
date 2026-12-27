@@ -21,7 +21,7 @@
       story-sentence("You heard him yourselves to-night.", note(
         "P",
         "to-night",
-        zh: "= tonight: 今晚（原著老式拼写）",
+        zh: "= tonight: 今晚(原著老式拼写)",
       )),
       story-sentence("Well, he has always answered me like that."),
       story-sentence("My sister thinks that I am going mad.", note(
@@ -104,7 +104,7 @@
         "C",
         "throw open",
         match: "threw open",
-        zh: "固定搭配，猛地推开、一把拉开（门 / 窗）",
+        zh: "固定搭配，猛地推开、一把拉开(门 / 窗)",
       )),
     ),
     story-paragraph(
@@ -126,7 +126,7 @@
           pos: "v",
           ipa: "/bles/",
           en: "Bless is used in expressions such as 'God bless' or 'bless you' to express affection, thanks, or good wishes.",
-          zh: "（用于表达爱意、感谢或祝愿）愿上帝保佑",
+          zh: "(用于表达爱意、感谢或祝愿)愿上帝保佑",
         ),
       ),
     ),

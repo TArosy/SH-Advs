@@ -55,7 +55,7 @@
           en: "An institute is an organization set up to do a particular type of work, especially research or teaching. You can also use institute to refer to the building the organization occupies. | If you institute a system, rule, or course of action, you start it.",
         ),
         note("P", "by which", zh: "通过这个组织 / 借助这个活动"),
-        note("P", "on consideration of", zh: "以交付…… 作为条件；付（钱）"),
+        note("P", "on consideration of", zh: "以交付…… 作为条件；付(钱)"),
         note(
           "W",
           "penny",
@@ -100,7 +100,7 @@
           pos: "n",
           ipa: "/'ɡrævəti/",
           en: "The gravity of someone's behaviour or speech is the extremely serious way in which they behave or speak.",
-          zh: "（言谈举止的）庄重，严肃",
+          zh: "(言谈举止的)庄重，严肃",
         ),
       ),
       story-sentence(
@@ -127,7 +127,7 @@
           pos: "v",
           ipa: "/baʊ/",
           en: "When you bow to someone, you briefly bend your body towards them as a formal way of greeting them or showing respect.",
-          zh: "鞠躬，欠身（打招呼或表示恭敬）",
+          zh: "鞠躬，欠身(打招呼或表示恭敬)",
         ),
         note(
           "W",
@@ -164,7 +164,7 @@
         note(
           "IC",
           "nothing whatever",
-          zh: "无论什么都不，完全什么都没有（whatever 用来加强否定语气）",
+          zh: "无论什么都不，完全什么都没有(whatever 用来加强否定语气)",
         ),
       ),
       story-sentence("Are you hungry, Watson?”"),

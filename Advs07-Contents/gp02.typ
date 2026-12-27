@@ -23,7 +23,11 @@
       ),
     ),
     story-paragraph(
-      story-sentence("“Not at all. I am glad to have a friend with whom I can discuss my results."),
+      story-sentence("“Not at all. I am glad to have a friend with whom I can discuss my results.", note(
+        "IC",
+        "Not at all",
+        zh: "不客气(回应感谢) | 一点也不，完全不(否定)",
+      )),
       story-sentence(
         "“The matter is a perfectly trivial one”—he jerked his thumb in the direction of the old hat—“but there are points in connection with it which are not entirely devoid of interest and even of instruction.",
         note(

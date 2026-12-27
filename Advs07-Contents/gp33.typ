@@ -43,7 +43,7 @@
           "P",
           "touch upon the shoulder",
           match: "touched him upon the shoulder",
-          zh: "拍肩膀（旧式书面表达）",
+          zh: "拍肩膀(旧式书面表达)",
         ),
       ),
       story-sentence(

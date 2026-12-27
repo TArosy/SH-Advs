@@ -78,7 +78,7 @@
         "C",
         "get to sb",
         match: "get to him",
-        zh: "设法见到某人、找到某人、抵达他那里（带有 “要克服困难才能见到” 的意味）",
+        zh: "设法见到某人、找到某人、抵达他那里(带有 “要克服困难才能见到” 的意味)",
       )),
       story-sentence(
         "I thought of the agonies I had gone through in coming from the hotel.",
@@ -90,7 +90,7 @@
           ipa: "/'æɡəni/",
           en: "Agony is great physical or mental pain.",
         ),
-        note("C", "go through", match: "gone through", zh: "经历、经受（苦难 / 险境）"),
+        note("C", "go through", match: "gone through", zh: "经历、经受(苦难 / 险境)"),
       ),
       story-sentence(
         "I might at any moment be seized and searched, and there would be the stone in my waistcoat pocket.",

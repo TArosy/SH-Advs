@@ -8,7 +8,7 @@
       story-sentence("Then the charge against him will break down.”", note(
         "IC",
         "break down",
-        zh: "（证据、指控、论点）垮掉、失效、无法成立",
+        zh: "(证据、指控、论点)垮掉、失效、无法成立",
       )),
     ),
     story-paragraph(
@@ -49,7 +49,7 @@
           "IC",
           "take it into their heads to do sth",
           match: "take it into their heads to ",
-          zh: "固定习语，突然心血来潮、忽然想到要做某事（常指出人意料地）",
+          zh: "固定习语，突然心血来潮、忽然想到要做某事(常指出人意料地)",
         ),
       ),
       story-sentence("There was no place about the hotel where it would be safe."),

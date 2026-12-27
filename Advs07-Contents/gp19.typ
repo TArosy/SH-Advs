@@ -140,7 +140,7 @@
           ipa: "/'suːɪsaɪd/",
           en: "People who commit suicide deliberately kill themselves because they do not want to continue living.",
         ),
-        note("IP", "brought about", zh: "过去分词短语，修饰前面一连串事件：（这些案件都是）由它引发、造成"),
+        note("IP", "brought about", zh: "过去分词短语，修饰前面一连串事件：(这些案件都是)由它引发、造成"),
         note(
           "IC",
           "for the sake of",
@@ -196,7 +196,7 @@
       ),
       story-sentence(
         "I’ll lock it up in my strong box now and drop a line to the Countess to say that we have it.”",
-        note("P", "drop a line", zh: "（口语、老式）写一封简短的信、捎个便条"),
+        note("P", "drop a line", zh: "(口语、老式)写一封简短的信、捎个便条"),
       ),
     ),
     story-paragraph(
@@ -231,7 +231,7 @@
         note(
           "KP",
           "professional round",
-          zh: "（警察）例行巡查、外勤执勤",
+          zh: "(警察)例行巡查、外勤执勤",
         ),
       ),
       story-sentence(

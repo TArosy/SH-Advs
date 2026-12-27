@@ -70,7 +70,7 @@
       ),
       story-sentence(
         "Here you are, Peterson, run down to the advertising agency and have this put in the evening papers.”",
-        note("IC", "Here you are", zh: "给你（递出纸条 / 文稿时的口头用语）。"),
+        note("IC", "Here you are", zh: "给你(递出纸条 / 文稿时的口头用语)。"),
         note(
           "W",
           "agency",
