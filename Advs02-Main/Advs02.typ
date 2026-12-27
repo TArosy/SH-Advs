@@ -7,7 +7,7 @@
 
 //----------------------------------------------------------------------------------------
 // gp01-gp10
-// #import "../Advs02-Contents/gp01.typ": gp01
+#import "../Advs02-Contents/gp01.typ": gp01
 // #import "../Advs02-Contents/gp02.typ": gp02
 // #import "../Advs02-Contents/gp03.typ": gp03
 // #import "../Advs02-Contents/gp04.typ": gp04
@@ -59,7 +59,7 @@
 //----------------------------------------------------------------------------------------
 #let Advs02-article = (
   // gp01-gp10
-  // gp01,
+  gp01,
   // gp02,
   // gp03,
   // gp04,

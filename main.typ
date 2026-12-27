@@ -23,9 +23,9 @@
   #text(font: ("Noto Sans SC", "Arial"), size: 17pt, weight: "bold")[
     #article-title
   ]
-  #v(4pt)
+  #v(8pt)
   #line(length: 100%, stroke: 0.8pt + rgb("#4472C4"))
-  #v(3pt)
+  #v(6pt)
   #text(font: "Times New Roman", size: 15pt, weight: "bold", style: "italic")[
     #article-author
   ]
